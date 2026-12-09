@@ -36,6 +36,11 @@ eu:
         public_opening_times: Hasiera orduak
         reg_number_seq: Erbiltzailearen sekuentzia zenbakia.
         updated_at: Eguneratua
+        time_unit_abbreviation: "Forma laburra"
+        time_unit_few: "Izena 2–4en ondoren"
+        time_unit_many: "Izena 5en edo gehiagoren ondoren"
+        time_unit_one: "Izena 1en ondoren"
+        time_unit_other: "Izena gainerako kasuetan"
       post:
         category: Kategoria
         created_at: Sortua
@@ -430,6 +435,15 @@ eu:
     show:
       contact_information: kontaktuaren informazioa
       join_timebank: 
+    form:
+      time_unit: "Denbora-unitatea"
+      time_unit_examples:
+        abbreviation: "adib. Tal"
+        few: "hizkuntza batzuetan bakarrik"
+        many: "hizkuntza batzuetan bakarrik"
+        one: "adib. talentu"
+        other: "adib. talentu"
+      time_unit_hint: "Utzi hutsik orduetan zenbatzeko. Unitateari izen propioa emateko, bete 1en ondoren, 2–4en ondoren, 5en edo gehiagoren ondoren eta gainerako kasuetan (zatikiak) erabiltzen diren formak, eta kopuruen ondoan erakusten den forma laburra."
   pages:
     about:
       app-mobile: Mugikorrerako Appa
@@ -644,3 +658,9 @@ eu:
       next: Hurrengoa
       previous: Aurrekoa
       truncate: Eten
+  time_unit:
+    abbreviation: "h"
+    field_label: "%{unit} (1 %{abbreviation} = ordu 1)"
+    name:
+      one: "ordu"
+      other: "ordu"

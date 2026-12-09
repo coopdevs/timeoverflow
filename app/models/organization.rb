@@ -27,6 +27,17 @@ class Organization < ApplicationRecord
 
   validates :name, presence: true, uniqueness: true
 
+  # Name of the time unit, e.g. { "one" => "talent", "other" => "talents", "abbreviation" => "Tal" }.
+  # Keys are the plural categories of the language (one, few, many, other). Empty means hours.
+  TIME_UNIT_FORMS = %w[one few many other].freeze
+  # The plural rule of a language (from rails-i18n), not a text to translate.
+  PLURAL_RULE = :"i18n.plural.rule"
+  store_accessor :time_unit, :one, :few, :many, :other, :abbreviation, prefix: true
+  validates :time_unit_one, :time_unit_few, :time_unit_many, :time_unit_other, :time_unit_abbreviation,
+            length: { maximum: 30 }
+  validates :time_unit_one, :time_unit_abbreviation, presence: true, if: :custom_time_unit?
+  before_validation :clean_time_unit
+
   LOGO_CONTENT_TYPES = %w(image/jpeg image/png image/gif)
   validates :logo, content_type: LOGO_CONTENT_TYPES
 
@@ -35,6 +46,24 @@ class Organization < ApplicationRecord
 
   def to_s
     "#{name}"
+  end
+
+  def custom_time_unit?
+    (TIME_UNIT_FORMS + ["abbreviation"]).any? { |key| time_unit[key].present? }
+  end
+
+  # The unit's name for a number, in the plural form of the current language:
+  # 1 talent, 2 talenty, 5 talentów, 1,5 talentu. Missing forms fall
+  # back to "other", then to "one".
+  def time_unit_name(count, locale: I18n.locale)
+    return I18n.t("time_unit.name", count: count, locale: locale) unless custom_time_unit?
+
+    category = plural_category(count, locale)
+    [category, "other", "one"].map { |key| time_unit[key.to_s] }.find(&:present?)
+  end
+
+  def time_unit_abbr
+    custom_time_unit? ? time_unit_abbreviation : I18n.t("time_unit.abbreviation")
   end
 
   def all_transfers_with_accounts
@@ -73,6 +102,15 @@ class Organization < ApplicationRecord
     ensure_reg_number_seq
     increment!(:reg_number_seq)
     reg_number_seq
+  end
+
+  def clean_time_unit
+    self.time_unit = (time_unit || {}).to_h.transform_values { |value| value.to_s.strip }.compact_blank
+  end
+
+  def plural_category(count, locale)
+    rule = I18n.t(PLURAL_RULE, locale: locale, resolve: false)
+    rule.respond_to?(:call) ? rule.call(count) : (count == 1 ? :one : :other)
   end
 
   def ensure_url

@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td><%= t('global.amount') %></td>
-    <td><%= seconds_to_hm(@transfer_amount.to_i) %></td>
+    <td><%= seconds_with_unit(@transfer_amount.to_i) %></td>
   </tr>
   <% if @transfer_post_id %>
     <tr>

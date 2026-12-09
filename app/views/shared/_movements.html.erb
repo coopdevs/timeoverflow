@@ -54,7 +54,7 @@
             </td>
             <td>
               <strong class="<%= green_red(mv.amount) %>">
-                <%= seconds_to_hm(mv.amount) %>
+                <%= seconds_with_unit(mv.amount, mv.account.organization) %>
               </strong>
             </td>
           </tr>

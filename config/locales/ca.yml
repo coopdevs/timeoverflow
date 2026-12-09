@@ -36,6 +36,11 @@ ca:
         public_opening_times: Horari d'atenció al públic
         reg_number_seq: Nombre de seqüència d'usuari
         updated_at: Actualitzat
+        time_unit_abbreviation: "Forma curta"
+        time_unit_few: "Nom després de 2–4"
+        time_unit_many: "Nom després de 5 o més"
+        time_unit_one: "Nom després d'1"
+        time_unit_other: "Nom en els altres casos"
       post:
         category: Categoria
         created_at: Creat
@@ -430,6 +435,15 @@ ca:
       contact_information: Informació de contacte
       join_timebank: No dubtis en contactar amb el Banc de Temps per unir-te o per
         preguntar qualsevol dubte.
+    form:
+      time_unit: "Unitat de temps"
+      time_unit_examples:
+        abbreviation: "p. ex. Tal"
+        few: "només en alguns idiomes"
+        many: "només en alguns idiomes"
+        one: "p. ex. platí"
+        other: "p. ex. talents"
+      time_unit_hint: "Deixa-ho buit per comptar en hores. Per donar un nom propi a la unitat, omple les formes que s'usen després d'1, de 2–4, de 5 o més i en els altres casos (fraccions), i una forma curta que es mostra al costat de les quantitats."
   pages:
     about:
       app-mobile: Aplicació Mòbil
@@ -649,3 +663,9 @@ ca:
       next: Següent &rsaquo;
       previous: "&lsaquo; Anterior"
       truncate: "&hellip;"
+  time_unit:
+    abbreviation: "h"
+    field_label: "%{unit} (1 %{abbreviation} = 1 hora)"
+    name:
+      one: "hora"
+      other: "hores"

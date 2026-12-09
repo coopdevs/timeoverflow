@@ -499,7 +499,8 @@ CREATE TABLE public.organizations (
     neighborhood character varying,
     city character varying,
     domain character varying,
-    highlighted boolean DEFAULT false
+    highlighted boolean DEFAULT false,
+    time_unit jsonb DEFAULT '{}'::jsonb NOT NULL
 );
 
 
@@ -1395,4 +1396,5 @@ INSERT INTO "schema_migrations" (version) VALUES
 ('20241230170753'),
 ('20250215163404'),
 ('20250215163405'),
-('20250215163406');
+('20250215163406'),
+('20261209120000');

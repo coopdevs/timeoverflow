@@ -36,6 +36,11 @@ ja:
         public_opening_times: 営業時間
         reg_number_seq: ユーザー番号
         updated_at: 更新
+        time_unit_abbreviation: "短い形"
+        time_unit_few: "名前（2〜4のとき）"
+        time_unit_many: "名前（5以上のとき）"
+        time_unit_one: "名前（1のとき）"
+        time_unit_other: "名前（その他）"
       post:
         category: カテゴリ
         created_at: 作成
@@ -394,6 +399,15 @@ ja:
     show:
       contact_information: 連絡先
       join_timebank: タイムバンクにご参加いただくため、ご質問等ありましたら、お気軽にお問い合わせください。
+    form:
+      time_unit: "時間の単位"
+      time_unit_examples:
+        abbreviation: "例：Tal"
+        few: "一部の言語のみ"
+        many: "一部の言語のみ"
+        one: "例：タレント"
+        other: "例：タレント"
+      time_unit_hint: "空欄のままにすると時間で数えます。単位に独自の名前を付けるには、数のあとに使う形と、数量の横に表示する短い形を入力してください。"
   pages:
     about:
       app-mobile: モバイルアプリ
@@ -598,3 +612,9 @@ ja:
       next: 次
       previous: 前
       truncate: 
+  time_unit:
+    abbreviation: "h"
+    field_label: "%{unit}（1 %{abbreviation} = 1時間）"
+    name:
+      one: "時間"
+      other: "時間"

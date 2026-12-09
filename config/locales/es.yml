@@ -36,6 +36,11 @@ es:
         public_opening_times: Horario de atención al público
         reg_number_seq: Número de secuencia de usuario
         updated_at: Actualizado
+        time_unit_one: "Nombre tras 1"
+        time_unit_few: "Nombre tras 2–4"
+        time_unit_many: "Nombre tras 5 o más"
+        time_unit_other: "Nombre en los demás casos"
+        time_unit_abbreviation: "Forma corta"
       post:
         category: Categoria
         created_at: Creado
@@ -447,6 +452,15 @@ es:
       contact_information: Información de contacto
       join_timebank: No dudes en contactar con el Banco de Tiempo para unirte o para
         resolver dudas.
+    form:
+      time_unit: "Unidad de tiempo"
+      time_unit_hint: "Déjalo vacío para contar en horas. Para dar a la unidad un nombre propio, rellena las formas que se usan tras 1, tras 2–4, tras 5 o más y en los demás casos (fracciones), y una forma corta que se muestra junto a las cantidades."
+      time_unit_examples:
+        one: "p. ej. talento"
+        few: "solo en algunos idiomas"
+        many: "solo en algunos idiomas"
+        other: "p. ej. talentos"
+        abbreviation: "p. ej. Tal"
   pages:
     about:
       app-mobile: App Móvil
@@ -669,3 +683,9 @@ es:
       next: Siguiente &rsaquo;
       previous: "&lsaquo; Anterior"
       truncate: "&hellip;"
+  time_unit:
+    abbreviation: "h"
+    field_label: "%{unit} (1 %{abbreviation} = 1 hora)"
+    name:
+      one: "hora"
+      other: "horas"

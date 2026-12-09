@@ -36,6 +36,11 @@ en:
         public_opening_times: Opening hours
         reg_number_seq: User sequence number
         updated_at: Updated
+        time_unit_one: "Name after 1"
+        time_unit_few: "Name after 2–4"
+        time_unit_many: "Name after 5 and more"
+        time_unit_other: "Name in other cases"
+        time_unit_abbreviation: "Short form"
       post:
         category: Category
         created_at: Created
@@ -442,6 +447,15 @@ en:
       contact_information: Contact information
       join_timebank: Don't hesitate to contact the time bank to join it or ask any
         questions.
+    form:
+      time_unit: "Time unit"
+      time_unit_hint: "Leave empty to count in hours. To give the unit your own name, fill in the forms used after 1, after 2–4, after 5 and more and in other cases (fractions), and a short form shown next to amounts."
+      time_unit_examples:
+        one: "e.g. talent"
+        few: "only in some languages"
+        many: "only in some languages"
+        other: "e.g. talents"
+        abbreviation: "e.g. Tal"
   pages:
     about:
       app-mobile: Mobile App
@@ -664,3 +678,9 @@ en:
       next: Next
       previous: Previous
       truncate: Truncate
+  time_unit:
+    abbreviation: "h"
+    field_label: "%{unit} (1 %{abbreviation} = 1 hour)"
+    name:
+      one: "hour"
+      other: "hours"

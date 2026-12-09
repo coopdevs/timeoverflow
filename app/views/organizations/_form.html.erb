@@ -10,5 +10,16 @@
   <%= f.input :neighborhood %>
   <%= f.input :city %>
   <%= f.input :logo, input_html: { accept: Organization::LOGO_CONTENT_TYPES.join(',') } %>
+  <fieldset class="mb-3">
+    <legend class="h5"><%= t(".time_unit") %></legend>
+    <p class="form-text"><%= t(".time_unit_hint") %></p>
+    <div class="row">
+      <% (Organization::TIME_UNIT_FORMS + ["abbreviation"]).each do |key| %>
+        <div class="col-6 col-md">
+          <%= f.input :"time_unit_#{key}", required: false, hint: t(".time_unit_examples.#{key}") %>
+        </div>
+      <% end %>
+    </div>
+  </fieldset>
   <%= f.button :submit %>
 <% end %>

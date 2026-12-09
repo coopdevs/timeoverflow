@@ -36,6 +36,11 @@ pl:
         public_opening_times: Godziny otwarcia
         reg_number_seq: Kolejny numer członka
         updated_at: Zaktualizowano
+        time_unit_one: "Nazwa po 1"
+        time_unit_few: "Nazwa po 2–4"
+        time_unit_many: "Nazwa po 5 i więcej"
+        time_unit_other: "Nazwa w innych przypadkach"
+        time_unit_abbreviation: "Skrót"
       post:
         category: Kategoria
         created_at: Utworzono
@@ -481,6 +486,15 @@ pl:
       contact_information: Dane kontaktowe
       join_timebank: Skontaktuj się z bankiem czasu, jeśli chcesz dołączyć albo masz
         pytania.
+    form:
+      time_unit: "Jednostka czasu"
+      time_unit_hint: "Puste pola – liczymy w godzinach. Własna nazwa jednostki: wpisz formy używane po 1, po 2–4, po 5 i więcej oraz w innych przypadkach (ułamki), a także skrót pokazywany przy kwotach."
+      time_unit_examples:
+        one: "np. talent"
+        few: "np. talenty"
+        many: "np. talentów"
+        other: "np. talentu (1,5)"
+        abbreviation: "np. Tal"
   pages:
     about:
       app-mobile: Aplikacja mobilna
@@ -707,3 +721,11 @@ pl:
       next: Następna
       previous: Poprzednia
       truncate: "…"
+  time_unit:
+    abbreviation: "godz."
+    field_label: "%{unit} (1 %{abbreviation} = 1 godzina)"
+    name:
+      one: "godzina"
+      few: "godziny"
+      many: "godzin"
+      other: "godziny"

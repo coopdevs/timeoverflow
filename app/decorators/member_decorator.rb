@@ -24,7 +24,7 @@ class MemberDecorator < ViewModel
   end
 
   def account_balance
-    view.seconds_to_hm(object.account.try(:balance))
+    view.seconds_with_unit(object.account.try(:balance), object.organization)
   end
 
   def toggle_manager_member_path

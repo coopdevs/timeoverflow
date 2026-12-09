@@ -36,6 +36,11 @@ nl-NL:
         public_opening_times: Openingstijden
         reg_number_seq: Gebruikersvolgnummer
         updated_at: Bijgewerkt
+        time_unit_abbreviation: "Korte vorm"
+        time_unit_few: "Naam na 2–4"
+        time_unit_many: "Naam na 5 of meer"
+        time_unit_one: "Naam na 1"
+        time_unit_other: "Naam in andere gevallen"
       post:
         category: Categorie
         created_at: Aangemaakt
@@ -432,6 +437,15 @@ nl-NL:
       contact_information: Contactgegevens
       join_timebank: Neem gerust contact op met de tijdbank om u aan te melden of
         vragen te stellen.
+    form:
+      time_unit: "Tijdseenheid"
+      time_unit_examples:
+        abbreviation: "bv. Tal"
+        few: "alleen in sommige talen"
+        many: "alleen in sommige talen"
+        one: "bv. talent"
+        other: "bv. talenten"
+      time_unit_hint: "Laat leeg om in uren te tellen. Om de eenheid een eigen naam te geven, vul je de vormen in die gebruikt worden na 1, na 2–4, na 5 of meer en in andere gevallen (breuken), en een korte vorm die naast bedragen wordt getoond."
   pages:
     about:
       app-mobile: Mobiele app
@@ -653,3 +667,9 @@ nl-NL:
       next: Volgende
       previous: Vorige
       truncate: Afkorten
+  time_unit:
+    abbreviation: "u"
+    field_label: "%{unit} (1 %{abbreviation} = 1 uur)"
+    name:
+      one: "uur"
+      other: "uur"

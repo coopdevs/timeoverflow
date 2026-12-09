@@ -9,6 +9,7 @@
   <div class="form-inputs">
     <%= f.input :hours,
                 as: :integer,
+                label: time_unit_field_label,
                 input_html: {
                   min: 0,
                   "data-rule-either-hours-minutes-informed" => "true"

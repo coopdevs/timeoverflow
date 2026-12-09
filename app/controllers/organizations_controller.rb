@@ -52,6 +52,8 @@ class OrganizationsController < ApplicationController
   def organization_params
     params[:organization].permit(*%w[name theme email phone web
                                      public_opening_times description address
-                                     neighborhood city domain logo])
+                                     neighborhood city domain logo
+                                     time_unit_one time_unit_few time_unit_many time_unit_other
+                                     time_unit_abbreviation])
   end
 end
