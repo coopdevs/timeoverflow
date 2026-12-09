@@ -328,6 +328,7 @@ ja:
     pt-BR: ブラジルポルトガル語
     ja: 日本語
     nl-NL: オランダ語
+    pl: ポーランド語
   mailers_globals:
     footer:
       text: "%{organization_name}から"

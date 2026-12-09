@@ -1,0 +1,663 @@
+pl:
+  active_admin:
+    users:
+      organization: Bank czasu
+      confirm_user: Potwierdź użytkownika
+      confirmed_notice: Użytkownik został potwierdzony
+      upload_csv: Plik
+      upload_from_csv: Wczytaj z pliku CSV
+  activerecord:
+    attributes:
+      account:
+        balance: Saldo
+        organization: Organizacja
+      category:
+        created_at: Utworzono
+        name: Nazwa
+        name_translations: Nazwa (tłumaczenia)
+        parent: Kategoria nadrzędna
+        updated_at: Zaktualizowano
+      common:
+        created_at: Utworzono
+        updated_at: Zaktualizowano
+      inquiry:
+        is_group: Poszukiwanie grupowe
+      offer:
+        is_group: Oferta grupowa
+      organization:
+        address: Adres
+        city: Miejscowość
+        created_at: Utworzono
+        description: Opis
+        email: E-mail
+        name: Nazwa
+        neighborhood: Dzielnica
+        phone: Telefon
+        public_opening_times: Godziny otwarcia
+        reg_number_seq: Kolejny numer członka
+        updated_at: Zaktualizowano
+      post:
+        category: Kategoria
+        created_at: Utworzono
+        description: Opis
+        end_on: Do dnia
+        start_on: Od dnia
+        tag_list: Tagi
+        title: Tytuł
+        updated_at: Zaktualizowano
+      transfer:
+        amount: Ilość
+        created_at: Utworzono
+        hours: Godziny
+        minutes: Minuty
+        post: Ogłoszenie
+        reason: Komentarz
+        source: Konto źródłowe
+        updated_at: Zaktualizowano
+      user:
+        admin: Administrator banku czasu
+        alt_phone: Drugi telefon
+        created_at: Utworzono
+        date_of_birth: Data urodzenia
+        deactivated: Dezaktywowany
+        description: Opis
+        email: E-mail
+        gender: Płeć
+        last_sign_in_at: Ostatnie logowanie
+        notifications: Otrzymuj powiadomienia e-mail
+        organization: Organizacja
+        phone: Telefon
+        postcode: Kod pocztowy
+        push_notifications: Otrzymuj powiadomienia w telefonie
+        registration_date: Data rejestracji
+        registration_number: Numer członka
+        superadmin: Administrator systemu
+        confirm_immediately: Potwierdź od razu
+        unconfirmed_email: Niepotwierdzony e-mail
+        updated_at: Zaktualizowano
+        username: Imię i nazwisko
+    errors:
+      models:
+        organization:
+          attributes:
+            web:
+              url_format_invalid: ma nieprawidłowy format adresu
+        transfer:
+          attributes:
+            base:
+              same_account: Nie można przelać godzin na to samo konto
+        user:
+          attributes:
+            email:
+              invalid: jest nieprawidłowy
+    models:
+      category:
+        one: Kategoria
+        few: Kategorie
+        many: Kategorii
+        other: Kategorie
+      comment:
+        one: Komentarz
+        few: Komentarze
+        many: Komentarzy
+        other: Komentarze
+      inquiry:
+        one: Poszukiwanie
+        few: Poszukiwania
+        many: Poszukiwań
+        other: Poszukiwania
+      offer:
+        one: Oferta
+        few: Oferty
+        many: Ofert
+        other: Oferty
+      organization:
+        one: Bank czasu
+        few: Banki czasu
+        many: Banków czasu
+        other: Banki czasu
+      post:
+        one: Ogłoszenie
+        few: Ogłoszenia
+        many: Ogłoszeń
+        other: Ogłoszenia
+      transfer:
+        one: Przelew
+        few: Przelewy
+        many: Przelewów
+        other: Przelewy
+      user:
+        one: Użytkownik
+        few: Użytkownicy
+        many: Użytkowników
+        other: Użytkownicy
+  application:
+    landing:
+      button: Wejdź
+      slogan: Doceńmy nasz czas
+      sub_slogan: Blisko Ciebie działa bank czasu
+    login_form:
+      button: Zaloguj się
+      email: E-mail
+      password: Hasło
+      remember_check: Zapamiętaj mnie
+    menu:
+      sign_in: Zaloguj się
+      sing_out: Wyloguj się
+    menus:
+      offers_by_tag_link:
+        tags: Tagi
+    navbar:
+      admin: Zarządzaj
+      administration: Administracja
+      adminshort: Admin
+      all_transfers: Wszystkie przelewy
+      categories: Usługi
+      demographics: Dane demograficzne
+      global_activity: Aktywność ogólna
+      inactive_users: Nieaktywni użytkownicy
+      inquiry_public_link: Publiczny link do poszukiwań
+      last_login: Ostatnie logowanie
+      offer_public_link: Publiczny link do ofert
+      organizations: Banki czasu
+      reports: Raporty
+      sign_out: Wyloguj się
+      statistics: Statystyki
+      statistics_all_transfers: Wszystkie przelewy
+      stats: Statystyki
+      tags: Tagi
+      type_of_swaps: Rodzaje wymian
+      users: Użytkownicy
+      without_offers: Bez ofert
+    terms_conditions: Regulamin
+    tips:
+      entertag: Wpisz tagi oddzielone przecinkami
+      user_not_found: Nie znaleziono użytkownika.
+  devise:
+    confirmations:
+      confirmed: Twoje konto zostało potwierdzone.
+      confirmed_and_signed_in: Twoje konto zostało potwierdzone. Jesteś zalogowany(-a).
+      new:
+        resend_instructions: Wyślij ponownie instrukcję potwierdzenia
+        resend_instructions_button: Wyślij ponownie
+        resend_instructions_description: Jeśli zmieniono adres e-mail, wykonaj ten krok,
+          aby zmiana zaczęła obowiązywać
+      send_instructions: Za kilka minut otrzymasz e-mail z instrukcją potwierdzenia
+        konta.
+      send_paranoid_instructions: Jeśli Twój adres e-mail jest w naszej bazie, za kilka
+        minut otrzymasz e-mail z instrukcją potwierdzenia konta.
+    failure:
+      already_authenticated: Jesteś już zalogowany(-a).
+      inactive: Twoje konto nie zostało jeszcze aktywowane.
+      invalid: Nieprawidłowy e-mail lub hasło.
+      invalid_token: Nieprawidłowy token uwierzytelniający.
+      locked: Twoje konto jest zablokowane.
+      not_found_in_database: Nieprawidłowy e-mail lub hasło.
+      timeout: Sesja wygasła. Zaloguj się ponownie, aby kontynuować.
+      unauthenticated: Aby kontynuować, zaloguj się lub zarejestruj.
+      unconfirmed: Aby kontynuować, potwierdź swoje konto.
+      user:
+        last_attempt: 'Uwaga: została Ci ostatnia próba, zanim konto zostanie zablokowane'
+    mailer:
+      confirmation_instructions:
+        subject: Potwierdzenie konta
+      reset_password_instructions:
+        subject: Ustawienie nowego hasła
+      unlock_instructions:
+        subject: Odblokowanie konta
+    omniauth_callbacks:
+      failure: Nie udało się zalogować przez %{kind}, ponieważ „%{reason}”.
+      success: Zalogowano przez konto %{kind}.
+    passwords:
+      edit:
+        change_password: Zmień hasło
+        confirm_password: Powtórz nowe hasło
+        new_password: Nowe hasło
+        passwords_not_match: Hasła nie są takie same
+      new:
+        forgot_question: Ustaw nowe hasło
+        forgot_question_description: Podaj adres e-mail przypisany do konta, a wyślemy
+          Ci link do ustawienia nowego hasła.
+        send_instructions: Wyślij link
+      no_token: Na tę stronę można wejść tylko z linku w e-mailu o zmianie hasła. Jeśli
+        przychodzisz z takiego e-maila, sprawdź, czy użyto pełnego adresu z wiadomości.
+      send_instructions: Za kilka minut otrzymasz e-mail z instrukcją ustawienia nowego
+        hasła.
+      send_paranoid_instructions: Jeśli Twój adres e-mail jest w naszej bazie, za kilka
+        minut otrzymasz link do ustawienia nowego hasła.
+      updated: Hasło zostało zmienione. Jesteś zalogowany(-a).
+      updated_not_active: Hasło zostało zmienione.
+    registrations:
+      destroyed: Do zobaczenia! Twoje konto zostało usunięte. Mamy nadzieję, że jeszcze
+        do nas wrócisz.
+      edit:
+        cancel_account: Usuń konto
+        current_password: Obecne hasło
+        edit_user: Edytuj użytkownika
+        help_current_password: Podaj obecne hasło, aby potwierdzić zmiany
+        help_password: Zostaw puste, jeśli nie chcesz zmieniać hasła
+        password: Hasło
+        password_confirmation: Powtórz hasło
+        unhappy: Chcesz odejść?
+        update: Zapisz
+      new:
+        password: Hasło
+        password_confirmation: Powtórz hasło
+        sign_me_up: Zarejestruj mnie
+        sign_up: Rejestracja
+      signed_up: Witaj! Rejestracja przebiegła pomyślnie.
+      signed_up_but_inactive: Rejestracja przebiegła pomyślnie, ale nie możemy Cię
+        zalogować, bo konto nie zostało jeszcze aktywowane.
+      signed_up_but_locked: Rejestracja przebiegła pomyślnie, ale nie możemy Cię zalogować,
+        bo konto jest zablokowane.
+      signed_up_but_unconfirmed: Na Twój adres e-mail wysłaliśmy wiadomość z linkiem
+        potwierdzającym. Kliknij go, aby aktywować konto.
+      update_needs_confirmation: Zmiany w koncie zostały zapisane, ale musimy jeszcze
+        potwierdzić nowy adres e-mail. Sprawdź pocztę i kliknij link potwierdzający.
+      updated: Zmiany w koncie zostały zapisane.
+    sessions:
+      new:
+        remember_me: Zapamiętaj mnie
+        sign_in: Zaloguj się
+      user:
+        signed_in: Zalogowano
+        signed_out: Wylogowano
+    shared:
+      links:
+        didnt_receive_confirmation_instructions: Wyślij ponownie e-mail z potwierdzeniem
+        didnt_receive_unlock_instructions: Wyślij instrukcję odblokowania konta
+        forgot_your_password: Nie pamiętam hasła
+        sign_in: Zaloguj się
+        sign_in_with: Zaloguj się przez %{provider}
+        sign_up: Zarejestruj się
+    unlocks:
+      new:
+        resend_instructions: Wyślij ponownie instrukcję odblokowania
+        resend_instructions_button: Wyślij ponownie
+        resend_instructions_description: Jeśli więcej niż pięć razy podano błędne hasło,
+          wykonaj ten krok, aby odblokować konto
+      send_instructions: Za kilka minut otrzymasz e-mail z instrukcją odblokowania konta.
+      send_paranoid_instructions: Jeśli konto istnieje, za kilka minut otrzymasz e-mail
+        z instrukcją jego odblokowania.
+      unlocked: Konto zostało odblokowane. Zaloguj się, aby kontynuować.
+  errors:
+    internal_server_error:
+      description: Przepraszamy, podczas obsługi żądania wystąpił błąd. Powiadomienie
+        zostało wysłane automatycznie i zajmiemy się tym jak najszybciej.
+      title: Wewnętrzny błąd serwera
+    messages:
+      already_confirmed: zostało już potwierdzone, spróbuj się zalogować
+      confirmation_period_expired: należy potwierdzić w ciągu %{period}, poproś o nowy
+        link
+      expired: wygasło, poproś o nowe
+      not_found: nie znaleziono
+      not_locked: nie było zablokowane
+      not_saved:
+        one: 'Nie zapisano: %{resource} zawiera 1 błąd:'
+        few: 'Nie zapisano: %{resource} zawiera %{count} błędy:'
+        many: 'Nie zapisano: %{resource} zawiera %{count} błędów:'
+        other: 'Nie zapisano: %{resource} zawiera %{count} błędu:'
+    not_found:
+      description: Strona, której szukasz, nie istnieje. Możliwe, że adres zawiera literówkę
+        albo strona została przeniesiona.
+      title: Nie znaleziono strony
+  global:
+    add_new: Dodaj nowe
+    all: Wszystkie
+    amount: Ilość
+    announcements: Ogłoszenie
+    back: Wróć
+    balance: 'Saldo:'
+    cancel_membership: Trwałe usunięcie
+    contact_details: Dane kontaktowe
+    create: Utwórz
+    date: Data
+    decline: odrzuć
+    delete: Usuń
+    demote: Zmień na zwykłego członka
+    edit: Edytuj
+    enter_to_timebank: Wejdź do banku czasu
+    filter: Filtruj
+    from: Od
+    give_time: Przelew godzin
+    here: tutaj
+    home: Start
+    information: Informacje
+    locales_header: zmień język
+    member_count: 'Liczba członków:'
+    more: Więcej
+    movements: Wymiany
+    next: Dalej
+    or: lub
+    promote: Nadaj uprawnienia administratora
+    reason: Powód
+    required_field: "* Pole wymagane"
+    save: Zapisz
+    search: Szukaj
+    search_location: Szukaj według miejscowości
+    show: Pokaż
+    source_destination: Od/do
+    statistics: Statystyki
+    table:
+      actions: Działania
+    to: Do
+  helpers:
+    submit:
+      create: 'Dodaj: %{model}'
+      submit: Zapisz
+      update: Zapisz zmiany
+      transfer:
+        create: Przelej godziny
+      user:
+        create: Zapisz
+  inquiries:
+    edit:
+      submit: Zapisz poszukiwanie
+    index:
+      new_inquiry: Nowe ogłoszenie „szukam”
+    new:
+      submit: Dodaj poszukiwanie
+  layouts:
+    application:
+      about: O programie TimeOverflow
+      bdtnear: Znajdź bank czasu
+      edit_org: Edytuj %{organization}
+      edit_profile: Edytuj mój profil
+      help: Pomoc
+      login: Zaloguj się
+      manage_memberships: Zarządzaj członkostwem
+      no_memberhsip_warning: Rejestracja zakończy się, gdy poprosisz o <a href="%{link}">dołączenie
+        do banku czasu</a>, a bank czasu przyjmie Twoją prośbę. Jeśli w ciągu 30 dni
+        nie poprosisz o dołączenie do żadnego banku czasu, Twoje konto zostanie usunięte
+        z systemu.
+    report:
+      report_title: RAPORT
+  locales:
+    ca: Kataloński
+    en: Angielski
+    es: Hiszpański
+    eu: Baskijski
+    fr: Francuski
+    gl: Galicyjski
+    pt-BR: Portugalski
+    ja: Japoński
+    nl-NL: Niderlandzki
+    pl: Polski
+  mailers_globals:
+    footer:
+      text: "%{organization_name} w serwisie"
+      text_donation: Stowarzyszenie ADBdT udostępnia TimeOverflow bankom czasu bezpłatnie.
+        Jeśli chcesz pomóc w utrzymaniu i rozwoju platformy, %{href}.
+      text_donation_link: odwiedź tę stronę
+  multi_transfers:
+    multi_transfers: Przelewy zbiorowe
+    step:
+      confirm:
+        description: Potwierdź zmiany
+        type_of_transfer: Rodzaj przelewu
+      select_type:
+        description: Wybierz rodzaj przelewu
+      set_params:
+        description: Podaj liczbę godzin, powód i ogłoszenie (jeśli dotyczy).
+      set_source:
+        description: Wybierz konto lub konta, z których zostaną przelane godziny
+      set_target:
+        description: Wybierz konto lub konta, które otrzymają godziny
+    success: Przelewy zostały wykonane
+    types:
+      many_to_one: Wiele kont do jednego
+      one_to_many: Jedno konto do wielu
+      one_to_one: Jedno konto do jednego
+  offers:
+    edit:
+      submit: Zapisz ofertę
+    index:
+      by_category: Według kategorii
+      by_tag: Według tagu
+      filter: Filtruj
+      new_offer: Nowe ogłoszenie „oferuję”
+      offered_by: 'Liczba oferujących osób: %{size}'
+    new:
+      submit: Dodaj ofertę
+    show:
+      give_time_for: Przelej godziny za tę ofertę
+      offered_by: Oferuje
+  organization_notifier:
+    member_deleted:
+      body: Użytkownik %{username} wypisał się z banku czasu.
+    recent_posts:
+      subject: Nowe ogłoszenia
+      text1: 'Najnowsze oferty:'
+      text2: 'Najnowsze poszukiwania:'
+  organizations:
+    give_time:
+      give_time: Przelej godziny do
+    index:
+      member_count: Liczba członków
+    new:
+      new: Nowy bank czasu
+    show:
+      contact_information: Dane kontaktowe
+      join_timebank: Skontaktuj się z bankiem czasu, jeśli chcesz dołączyć albo masz
+        pytania.
+  pages:
+    about:
+      app-mobile: Aplikacja mobilna
+      app-mobile-text: Dostępna jest aplikacja mobilna TimeOverflow. <br /> Powstała
+        dzięki współpracy z miastem Barcelona w programie %{impulsem_link} (Barcelona
+        Activa) 2017–2018
+      banner-button: Poproś o dostęp do TimeOverflow
+      banner-subtitle: Skontaktujemy się, aby pomóc w uruchomieniu albo pokazać program
+      banner-title: Prowadzisz bank czasu?
+      empower-adbdt: ADBdT
+      empower-adbdt-title: Stowarzyszenie na rzecz Rozwoju Banków Czasu
+      empower-coopdevs: Coopdevs
+      empower-coopdevs-title: Coopdevs
+      empower-github: Github
+      empower-github-title: Github
+      empower-showmap: zobacz mapę
+      empower-showmap-title: Banki czasu
+      empower-text-1: TimeOverflow powstał dla banków czasu i razem z bankami czasu,
+        które działają naprawdę &mdash; %{showmap_link}. Jego celem jest wzmacnianie
+        ich dzięki internetowi.
+      empower-text-2: Dzięki wspólnej pracy %{coopdevs_link} i %{abdt_link} możemy
+        dziś udostępnić TimeOverflow wszystkim bankom czasu, które tego chcą, otwarcie
+        i bezpłatnie.
+      empower-text-3: Kod źródłowy TimeOverflow jest dostępny na otwartej licencji i
+        można go pobrać z %{github_link}
+      empower-title: Wzmacniamy banki czasu
+      feature-group-1: Zarządzanie bankiem czasu z rolami administratorów
+      feature-group-2: Sieć społeczna i bankowość online dostępne dla członków
+      feature-text-1: Dodawanie, usuwanie i edycja członków banku
+      feature-text-2: Publikowanie ofert i poszukiwań
+      feature-text-3: Księgowanie wymian i prowadzenie rozliczeń
+      feature-text-4: Członkowie banku czasu mogą korzystać z systemu i nawiązywać kontakt
+        z innymi członkami
+      feature-text-5: Publikowanie ofert i poszukiwań
+      feature-text-6: Przelewanie godzin innym członkom
+      impulsem-link: Impulsem el que fas
+      subtitle: TimeOverflow jest otwarty, bezpłatny i tworzony wspólnie
+      title: Program stworzony przez i dla
+      title2: banków czasu
+  petitions:
+    application_sent: Prośba została wysłana
+    application_sent_body: Dzień dobry! Twoja prośba o dołączenie do %{organization_name}
+      została wysłana.
+    application_status: Prośba %{status}
+    applications: Prośby o dołączenie
+    apply: Poproś o dołączenie
+    new: Nowa prośba o dołączenie
+    new_body: Dzień dobry, %{username} prosi o dołączenie do banku czasu %{organization_name}.
+      Możesz wejść %{here_link}, aby przyjąć albo odrzucić prośbę. Po przyjęciu prośby
+      użytkownik od razu pojawi się na liście członków.
+    status:
+      accepted: przyjęta
+      declined: odrzucona
+      pending: oczekująca
+      sent: wysłana
+    status_applications: 'Prośby o dołączenie: %{status}'
+  posts:
+    show:
+      info: "%{type}: ogłoszenie należy do banku czasu %{organization}."
+  reports:
+    download: Pobierz
+    download_all: Pobierz wszystko
+  shared:
+    movements:
+      delete_reason: Czy na pewno usunąć ten komentarz?
+      movements: Wymiany
+    post_form:
+      group_inquiry: Czy to poszukiwanie grupowe?
+      group_offer: Czy to oferta grupowa?
+      you_can_use: Możesz użyć
+  simple_form:
+    error_notification:
+      default_message: 'Popraw błędy zaznaczone poniżej:'
+    'no': Nie
+    options:
+      user:
+        gender:
+          female: Kobieta
+          male: Mężczyzna
+          others: Inna
+          prefer_not_to_answer: Wolę nie podawać
+    required:
+      mark: "*"
+      text: wymagane
+    'yes': Tak
+  statistics:
+    all_transfers:
+      date: Data
+      delete_reason: Czy na pewno usunąć ten komentarz?
+      from: Od
+      post: Ogłoszenie
+      quantity: Ilość
+      reason: Powód
+      to: Do
+      transfers: Wszystkie przelewy
+    demographics:
+      by_ages: Według wieku
+      by_gender: Według płci
+      demographics: Dane demograficzne
+      female: Kobiety
+      male: Mężczyźni
+      num_people: Liczba osób
+      unknown: Nie podano
+    global_activity:
+      bank_activity: Aktywność banku czasu
+      global_activity: Aktywność ogólna
+      num_swaps: " Wymiany"
+      per_month: Według miesięcy
+      show: Pokaż
+      total_hours: " Przelane godziny"
+      users_reg: " Zarejestrowani użytkownicy"
+    inactive_users:
+      days_without_swaps: Dni bez wymian
+      inactive_users: Nieaktywni użytkownicy
+      last_movement: Ostatnia wymiana
+      no_movements: Bez wymian
+    last_login:
+      last_login: Ostatnie logowanie
+      never_login: Nigdy się nie logował(-a)
+    type_swaps:
+      type_of_swaps: Rodzaje wymian
+      without_category: Bez kategorii
+      without_tags: Bez tagów
+    without_offers:
+      without_offers: Bez ofert
+  stats:
+    min_balance:
+      title: Najniższe salda użytkowników
+  tags:
+    alpha_grouped_index:
+      maintitle: Dostępne tagi
+  terms:
+    accept: Akceptuję
+    show:
+      accept: Akceptuję
+  transfers:
+    computation:
+      hour:
+        one: "%{count} godzina"
+        few: "%{count} godziny"
+        many: "%{count} godzin"
+        other: "%{count} godziny"
+      joiner: " i "
+      minute:
+        one: "%{count} minuta"
+        few: "%{count} minuty"
+        many: "%{count} minut"
+        other: "%{count} minuty"
+    new:
+      error_amount: Liczba godzin musi być większa od zera
+  users:
+    avatar:
+      change_your_image: Zmień zdjęcie
+      crop_the_image: Przytnij zdjęcie
+      max_size_warning: Zdjęcie jest za duże, maksymalny rozmiar to %{size} MB
+    confirm_email:
+      email_sent: Wysłaliśmy e-mail na adres %{email}. Po potwierdzeniu będzie można
+        poprosić o dołączenie do banku czasu.
+      please: Potwierdź adres e-mail
+    edit:
+      edit_user: Edytuj użytkownika
+    form:
+      notifications: Powiadomienia
+    give_time:
+      give_time: Przelej godziny do
+    index:
+      account_deactivated: Twoje konto w tym banku czasu zostało dezaktywowane
+      actions: Działania
+      active_warning: Zmienisz status konta użytkownika %{username}
+      cancel_warning: Usuniesz konto użytkownika %{username} z banku czasu
+      create: Dodaj nowego użytkownika
+      deactivated_warning: Jeśli uważasz, że konto zostało dezaktywowane przez pomyłkę,
+        skontaktuj się z administratorem, korzystając z danych poniżej.
+      manage_warning: Zmienisz uprawnienia użytkownika %{username}
+      members: Członkowie
+      user_created: Zapisano użytkownika %{uid} %{name}
+    member_card:
+      active_ago: Aktywność %{time} temu
+      no_activity: Brak aktywności
+    new:
+      cancel: Anuluj
+      create_more_users_button: Zapisz i dodaj kolejnego użytkownika
+      new_user: Nowy użytkownik
+      user_created_add: Zapisano użytkownika %{uid} %{name}, teraz dodaj kolejnego
+    show:
+      account: Ostatnie przelewy
+      accounts: Konta
+      balance: 'Saldo:'
+      categories: Oferowane usługi
+      created_at: 'Rejestracja:'
+      data: Dane użytkownika
+      date: Data
+      deleted_user: Ten użytkownik już nie istnieje
+      from_to: Od/do
+      inactive: "(nieaktywny)"
+      inactive_user: Ten użytkownik nie jest aktywny
+      invalid_format: Nieprawidłowy format, wybierz plik „.jpg”, „.jpeg” lub „.png”.
+      phone:
+        one: Telefon
+        few: Telefony
+        many: Telefonów
+        other: Telefony
+      post: Ogłoszenie
+      quantity: Ilość
+      reason: Powód
+      user_no: 'Nr członka:'
+    user_rows:
+      activate: Aktywuj
+      active_warning: Zmienisz status konta użytkownika %{user}
+      cancel_warning: Usuniesz konto użytkownika %{user} z banku czasu
+      deactivate: Dezaktywuj
+      delete_membership: Usuń członkostwo
+      manage_warning: Zmienisz uprawnienia użytkownika %{user}
+      sure_delete: Czy na pewno chcesz zrezygnować z członkostwa w %{organization_name}?
+  views:
+    pagination:
+      first: Pierwsza
+      last: Ostatnia
+      next: Następna
+      previous: Poprzednia
+      truncate: "…"
