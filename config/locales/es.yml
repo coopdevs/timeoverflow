@@ -363,6 +363,7 @@ es:
     pt-BR: Portugués
     ja: Japonés
     nl-NL: Holandès
+    pl: Polaco
   mailers_globals:
     footer:
       text: "%{organization_name} en"

@@ -362,6 +362,7 @@ fr:
     pt-BR: Portugais
     ja: 
     nl-NL: Néerlandais
+    pl: Polonais
   mailers_globals:
     footer:
       text: "%{organization_name} de"
