@@ -1,0 +1,62 @@
+// Small screens: lists, tables and search forms stay within the screen width.
+@include media-breakpoint-down(sm) {
+  // Wide tables (members, transfers, statistics) scroll sideways inside their card
+  // instead of squeezing every column to one word per line.
+  .table-responsive > .table {
+    min-width: 560px;
+  }
+
+  // Search forms wrap instead of pushing the page wider than the screen.
+  form.d-flex {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  form.d-flex > .d-flex {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  form .form-control.w-auto {
+    flex: 1 1 0%;
+    width: auto !important;
+    min-width: 0;
+  }
+
+  form.d-flex .btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  // Long e-mail addresses and names wrap instead of widening the page.
+  .content {
+    overflow-wrap: anywhere;
+  }
+}
+
+// A fading edge shows that a wide table continues sideways (browsers with scroll-driven
+// animations; elsewhere the table simply scrolls).
+@supports (animation-timeline: scroll()) {
+  @include media-breakpoint-down(sm) {
+    .table-responsive {
+      animation: table-scroll-hint linear both;
+      animation-timeline: scroll(self inline);
+    }
+  }
+
+  @keyframes table-scroll-hint {
+    0% {
+      mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent);
+    }
+
+    5%,
+    95% {
+      mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+    }
+
+    100% {
+      mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent);
+    }
+  }
+}
