@@ -38,7 +38,7 @@
             </td>
             <td>
               <% if mv.transfer&.post&.active? %>
-                <%= link_to mv.transfer.post, offer_path(mv.transfer.post) %>
+                <%= link_to mv.transfer.post, mv.transfer.post %>
               <% else %>
                 <%= mv.transfer.post %>
               <% end %>
