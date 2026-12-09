@@ -4,6 +4,8 @@ module UsersHelper
   end
 
   def phone_to(phone)
+    return if phone.blank?
+
     link_to phone, "tel:#{phone.to_s.gsub(/\s+/, '')}"
   end
 
