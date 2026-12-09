@@ -71,7 +71,7 @@ RSpec.describe PetitionsController do
       get :manage
 
       expect(response).to redirect_to(root_path)
-      expect(flash[:error]).to eq('You are not authorized to perform this action.')
+      expect(flash[:error]).to eq(I18n.t('global.not_authorized'))
     end
   end
 end

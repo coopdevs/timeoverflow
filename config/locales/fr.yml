@@ -317,6 +317,7 @@ fr:
     more: Plus
     movements: Échanges
     next: Suivant
+    not_authorized: "Vous n'avez pas l'autorisation d'effectuer cette action."
     or: ou
     promote: Convertir en administrateur
     reason: Raison
@@ -327,9 +328,11 @@ fr:
     show: Voir
     source_destination: Depuis/vers
     statistics: Statistiques
+    sure_delete_post: "Voulez-vous vraiment supprimer cette annonce ?"
     table:
       actions: Actions
     to: Vers
+    toggle_navigation: "Afficher ou masquer le menu"
   inquiries:
     edit:
       submit: Modifier la demande

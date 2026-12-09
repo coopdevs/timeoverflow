@@ -21,7 +21,7 @@
           </strong>
           <%= @organization.phone %>
           <br/>
-          <strong>Web</strong>
+          <strong><%= Organization.human_attribute_name 'web' %></strong>
           <%= link_to_if @organization.web.present?,
                          @organization.web,
                          @organization.web %>

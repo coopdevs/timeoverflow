@@ -17,7 +17,7 @@
 
     <% if short %>
       <div class="mb-3">
-        <label class="col-form-label form-label" for="user_password"><abbr title="required">*</abbr> <%= t('application.login_form.password') %></label>
+        <label class="col-form-label form-label" for="user_password"><abbr title="<%= t("simple_form.required.text") %>">*</abbr> <%= t('application.login_form.password') %></label>
         <div class="input__password-eye">
           <input class="form-control" required type="password" name="user[password]" id="user_password">
           <span class="show-password">

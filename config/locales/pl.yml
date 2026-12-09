@@ -343,6 +343,7 @@ pl:
     more: Więcej
     movements: Wymiany
     next: Dalej
+    not_authorized: "Nie masz uprawnień do wykonania tej czynności."
     or: lub
     promote: Nadaj uprawnienia administratora
     reason: Powód
@@ -353,9 +354,11 @@ pl:
     show: Pokaż
     source_destination: Od/do
     statistics: Statystyki
+    sure_delete_post: "Czy na pewno chcesz usunąć to ogłoszenie?"
     table:
       actions: Działania
     to: Do
+    toggle_navigation: "Pokaż lub ukryj menu"
   helpers:
     submit:
       create: 'Dodaj: %{model}'

@@ -316,6 +316,7 @@ pt-BR:
     more: Ver mais
     movements: Movimentos
     next: Próximo
+    not_authorized: "Você não tem permissão para realizar esta ação."
     or: 
     promote: Converter em administrador
     reason: Razão
@@ -326,9 +327,11 @@ pt-BR:
     show: Mostrar
     source_destination: Origem/Destino
     statistics: Estatísticas
+    sure_delete_post: "Tem certeza de que deseja excluir esta publicação?"
     table:
       actions: Ações
     to: Para
+    toggle_navigation: "Mostrar ou ocultar o menu"
   inquiries:
     edit:
       submit: Trocar demanda
