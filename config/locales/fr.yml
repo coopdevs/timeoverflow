@@ -406,6 +406,13 @@ fr:
   organization_notifier:
     member_deleted:
       body: L'utilisateur %{username} s'est désabonné de l'organisation.
+      subject: Adhésion supprimée - %{organization_name}
+    new_petition:
+      subject: Nouvelle demande - %{organization_name}
+    no_membership_warning:
+      subject: "N'oubliez pas de rejoindre une banque de temps"
+    petition_sent:
+      subject: Demande envoyée
     recent_posts:
       subject: Newsletter
       text1: 'Dernières offres publiées :'

@@ -406,6 +406,13 @@ eu:
   organization_notifier:
     member_deleted:
       body: Erabiltzaileak %{username} erakundetik baja eman du.
+      subject: Kidetza ezabatua - %{organization_name}
+    new_petition:
+      subject: Eskaera berria - %{organization_name}
+    no_membership_warning:
+      subject: Ez ahaztu denbora-banku batean sartzea
+    petition_sent:
+      subject: Eskaera behar bezala bidali da
     recent_posts:
       subject: Asteroko buletina
       text1: Argitaraturiko azken eskaintzak

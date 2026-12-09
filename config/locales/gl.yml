@@ -405,6 +405,13 @@ gl:
   organization_notifier:
     member_deleted:
       body: O usuario %{username} deu de baixa na organización.
+      subject: Membresía eliminada - %{organization_name}
+    new_petition:
+      subject: Nova solicitude - %{organization_name}
+    no_membership_warning:
+      subject: Non esquezas unirte a un banco de tempo
+    petition_sent:
+      subject: Solicitude enviada correctamente
     recent_posts:
       subject: Boletín informativo
       text1: 'Últimas ofertas publicadas:'
