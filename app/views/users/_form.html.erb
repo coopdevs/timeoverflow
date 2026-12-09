@@ -29,14 +29,16 @@
     <% end %>
 
     <%= f.input :phone %>
-    <%= f.input :alt_phone %>
-    <%= f.input :gender, collection: genders_collection %>
-    <%= f.input :date_of_birth,
-                start_year: Date.today.year - 90,
-                end_year: Date.today.year - 12,
-                include_blank: :true %>
+    <%= f.input :alt_phone if user_field_visible?(:alt_phone) %>
+    <%= f.input(:gender, collection: genders_collection) if user_field_visible?(:gender) %>
+    <% if user_field_visible?(:date_of_birth) %>
+      <%= f.input :date_of_birth,
+                  start_year: Date.today.year - 90,
+                  end_year: Date.today.year - 12,
+                  include_blank: :true %>
+    <% end %>
     <%= f.input :description, as: "text" %>
-    <%= f.input :postcode %>
+    <%= f.input :postcode if user_field_visible?(:postcode) %>
 
     <% if current_organization %>
       <%= label_tag :tag_list, t('activerecord.attributes.post.tag_list'), class: "form-label" %>
@@ -58,12 +60,14 @@
           <%= t('activerecord.attributes.user.notifications') %>
         <% end %>
       </div>
-      <div class="form-check">
-        <%= f.label :push_notifications, class: "form-label" do %>
-          <%= f.check_box :push_notifications %>
-          <%= t('activerecord.attributes.user.push_notifications') %>
-        <% end %>
-      </div>
+      <% if user_field_visible?(:push_notifications) %>
+        <div class="form-check">
+          <%= f.label :push_notifications, class: "form-label" do %>
+            <%= f.check_box :push_notifications %>
+            <%= t('activerecord.attributes.user.push_notifications') %>
+          <% end %>
+        </div>
+      <% end %>
     </div>
   </div>
   <div class="form-actions">

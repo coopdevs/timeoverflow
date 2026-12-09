@@ -1,4 +1,15 @@
 module UsersHelper
+  # Optional profile fields a time bank can hide from the sign-up and profile forms
+  # when it does not need the data, e.g.
+  # HIDDEN_USER_FIELDS=alt_phone,gender,date_of_birth,postcode,push_notifications
+  HIDEABLE_USER_FIELDS = %w[alt_phone gender date_of_birth postcode push_notifications].freeze
+
+  def user_field_visible?(field)
+    hidden = ENV.fetch("HIDDEN_USER_FIELDS", "").split(",").map(&:strip)
+    field = field.to_s
+    !(HIDEABLE_USER_FIELDS.include?(field) && hidden.include?(field))
+  end
+
   def genders_collection
     User::GENDERS.map(&:to_sym)
   end
