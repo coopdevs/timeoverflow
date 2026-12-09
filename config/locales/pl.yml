@@ -215,10 +215,22 @@ pl:
         last_attempt: 'Uwaga: została Ci ostatnia próba, zanim konto zostanie zablokowane'
     mailer:
       confirmation_instructions:
+        action: "Potwierdzam adres e-mail"
+        greeting: "Dzień dobry!"
+        instruction: "Potwierdź swój adres e-mail, klikając link poniżej:"
         subject: Potwierdzenie konta
       reset_password_instructions:
+        action: "Ustaw nowe hasło"
+        greeting: "Dzień dobry!"
+        instruction: "Otrzymaliśmy prośbę o ustawienie nowego hasła do Twojego konta. Możesz to zrobić, klikając link poniżej:"
+        instruction_2: "Jeśli to nie Ty prosisz o zmianę hasła, zignoruj tę wiadomość."
+        instruction_3: "Hasło pozostanie bez zmian, dopóki nie otworzysz linku i nie ustawisz nowego."
         subject: Ustawienie nowego hasła
       unlock_instructions:
+        action: "Odblokuj konto"
+        greeting: "Dzień dobry!"
+        instruction: "Aby je odblokować, kliknij link poniżej:"
+        message: "Konto zostało zablokowane po kilku nieudanych próbach logowania."
         subject: Odblokowanie konta
     omniauth_callbacks:
       failure: Nie udało się zalogować przez %{kind}, ponieważ „%{reason}”.
@@ -259,7 +271,7 @@ pl:
         password: Hasło
         password_confirmation: Powtórz hasło
         sign_me_up: Zarejestruj mnie
-        sign_up: Rejestracja
+        sign_up: "Zarejestruj się"
       signed_up: Witaj! Rejestracja przebiegła pomyślnie.
       signed_up_but_inactive: Rejestracja przebiegła pomyślnie, ale nie możemy Cię
         zalogować, bo konto nie zostało jeszcze aktywowane.
@@ -297,8 +309,7 @@ pl:
       unlocked: Konto zostało odblokowane. Zaloguj się, aby kontynuować.
   errors:
     internal_server_error:
-      description: Przepraszamy, podczas obsługi żądania wystąpił błąd. Powiadomienie
-        zostało wysłane automatycznie i zajmiemy się tym jak najszybciej.
+      description: "Przepraszamy, coś poszło nie tak. Spróbuj ponownie za chwilę."
       title: Wewnętrzny błąd serwera
     messages:
       already_confirmed: zostało już potwierdzone, spróbuj się zalogować
@@ -367,7 +378,7 @@ pl:
       transfer:
         create: Przelej godziny
       user:
-        create: Zapisz
+        create: "Załóż konto"
   inquiries:
     edit:
       submit: Zapisz poszukiwanie
@@ -381,7 +392,7 @@ pl:
       about: O programie TimeOverflow
       bdtnear: Znajdź bank czasu
       edit_org: Edytuj %{organization}
-      edit_profile: Edytuj mój profil
+      edit_profile: "Mój profil"
       help: Pomoc
       login: Zaloguj się
       manage_memberships: Zarządzaj członkostwem
@@ -444,7 +455,7 @@ pl:
       offered_by: Oferuje
   organization_notifier:
     member_deleted:
-      body: Użytkownik %{username} wypisał się z banku czasu.
+      body: "Osoba %{username} wypisała się z banku czasu."
       subject: Członek wypisał się – %{organization_name}
     new_petition:
       subject: Nowa prośba o dołączenie – %{organization_name}
@@ -512,8 +523,7 @@ pl:
   petitions:
     accept: Przyjmij
     application_sent: Prośba została wysłana
-    application_sent_body: Dzień dobry! Twoja prośba o dołączenie do %{organization_name}
-      została wysłana.
+    application_sent_body: "Dzień dobry! Twoja prośba o dołączenie do banku czasu %{organization_name} została wysłana."
     application_status: Prośba %{status}
     applications: Prośby o dołączenie
     apply: Poproś o dołączenie
@@ -635,7 +645,7 @@ pl:
         poprosić o dołączenie do banku czasu.
       please: Potwierdź adres e-mail
     edit:
-      edit_user: Edytuj użytkownika
+      edit_user: "Edytuj profil"
     form:
       notifications: Powiadomienia
     give_time:
@@ -689,7 +699,7 @@ pl:
       deactivate: Dezaktywuj
       delete_membership: Usuń członkostwo
       manage_warning: Zmienisz uprawnienia użytkownika %{user}
-      sure_delete: Czy na pewno chcesz zrezygnować z członkostwa w %{organization_name}?
+      sure_delete: "Czy na pewno chcesz wypisać się z banku czasu %{organization_name}? Twoje ogłoszenia zostaną ukryte. Jeśli nie należysz do innego banku czasu, Twoje konto zostanie usunięte na stałe."
   views:
     pagination:
       first: Pierwsza
