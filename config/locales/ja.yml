@@ -370,6 +370,13 @@ ja:
   organization_notifier:
     member_deleted:
       body: ユーザー%{username}が退会しました。
+      subject: メンバーシップ削除 - %{organization_name}
+    new_petition:
+      subject: 新しい参加申請 - %{organization_name}
+    no_membership_warning:
+      subject: タイムバンクへの参加をお忘れなく
+    petition_sent:
+      subject: 参加申請を送信しました
     recent_posts:
       subject: ニュースレター
       text1: '公開された最新のオファー:'

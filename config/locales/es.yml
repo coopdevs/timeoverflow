@@ -419,6 +419,13 @@ es:
   organization_notifier:
     member_deleted:
       body: El usuario %{username} se ha dado de baja de la organización.
+      subject: Membresía eliminada - %{organization_name}
+    new_petition:
+      subject: Nueva solicitud - %{organization_name}
+    no_membership_warning:
+      subject: No olvides unirte a un banco de tiempo
+    petition_sent:
+      subject: Solicitud enviada correctamente
     recent_posts:
       subject: Boletín semanal
       text1: 'Últimas ofertas publicadas:'

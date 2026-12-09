@@ -442,6 +442,13 @@ pl:
   organization_notifier:
     member_deleted:
       body: Użytkownik %{username} wypisał się z banku czasu.
+      subject: Członek wypisał się – %{organization_name}
+    new_petition:
+      subject: Nowa prośba o dołączenie – %{organization_name}
+    no_membership_warning:
+      subject: Nie zapomnij poprosić o dołączenie do banku czasu
+    petition_sent:
+      subject: Prośba o dołączenie wysłana
     recent_posts:
       subject: Nowe ogłoszenia
       text1: 'Najnowsze oferty:'

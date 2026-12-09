@@ -405,6 +405,13 @@ ca:
   organization_notifier:
     member_deleted:
       body: L'usuari %{username} s'ha donat de baixa de l'organització.
+      subject: Membre donat de baixa - %{organization_name}
+    new_petition:
+      subject: Nova sol·licitud - %{organization_name}
+    no_membership_warning:
+      subject: No oblidis unir-te a un banc de temps
+    petition_sent:
+      subject: Sol·licitud enviada correctament
     recent_posts:
       subject: Butlletí setmanal
       text1: 'Últimas ofertas publicadas:'

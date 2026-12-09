@@ -414,6 +414,13 @@ en:
   organization_notifier:
     member_deleted:
       body: User %{username} has unsubscribed from the organization.
+      subject: Membership deleted - %{organization_name}
+    new_petition:
+      subject: New application - %{organization_name}
+    no_membership_warning:
+      subject: Do not forget to join a Timebank
+    petition_sent:
+      subject: Application sent correctly
     recent_posts:
       subject: Newsletter
       text1: 'Latest offers published:'

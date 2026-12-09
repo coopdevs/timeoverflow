@@ -405,6 +405,13 @@ pt-BR:
   organization_notifier:
     member_deleted:
       body: O usuário %{username} cancelou a inscrição na organização.
+      subject: Associação removida - %{organization_name}
+    new_petition:
+      subject: Nova solicitação - %{organization_name}
+    no_membership_warning:
+      subject: Não se esqueça de entrar em um banco de tempo
+    petition_sent:
+      subject: Solicitação enviada com sucesso
     recent_posts:
       subject: Boletim semanal
       text1: 'Últimas ofertas publicadas:'

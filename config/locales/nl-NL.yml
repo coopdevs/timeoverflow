@@ -407,6 +407,13 @@ nl-NL:
   organization_notifier:
     member_deleted:
       body: Gebruiker %{username} heeft zich afgemeld bij de organisatie.
+      subject: Lidmaatschap verwijderd - %{organization_name}
+    new_petition:
+      subject: Nieuwe aanvraag - %{organization_name}
+    no_membership_warning:
+      subject: Vergeet niet lid te worden van een tijdbank
+    petition_sent:
+      subject: Aanvraag verzonden
     recent_posts:
       subject: Nieuwsbrief
       text1: 'Laatst gepubliceerde aanbiedingen:'
