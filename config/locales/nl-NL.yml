@@ -317,6 +317,7 @@ nl-NL:
     more: Meer
     movements: Transacties
     next: Volgende
+    not_authorized: "Je hebt geen toestemming voor deze actie."
     or: of
     promote: Promotie tot beheerder
     reason: Reden
@@ -327,9 +328,11 @@ nl-NL:
     show: Tonen
     source_destination: Van/tot
     statistics: Statistieken
+    sure_delete_post: "Weet je zeker dat je dit bericht wilt verwijderen?"
     table:
       actions: Acties
     to: Naar
+    toggle_navigation: "Menu tonen of verbergen"
   inquiries:
     edit:
       submit: Verzoek wijzigen

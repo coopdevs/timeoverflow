@@ -316,6 +316,7 @@ gl:
     more: Máis
     movements: Transaccións
     next: Próximo
+    not_authorized: "Non tes permiso para realizar esta acción."
     or: 
     promote: Promover á persoa administradora
     reason: Razón
@@ -326,9 +327,11 @@ gl:
     show: Amosar
     source_destination: Dende/ata
     statistics: Estatísticas
+    sure_delete_post: "Seguro que queres eliminar esta publicación?"
     table:
       actions: Accións
     to: A
+    toggle_navigation: "Mostrar ou ocultar o menú"
   inquiries:
     edit:
       submit: Cambiar consulta

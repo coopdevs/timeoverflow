@@ -285,6 +285,7 @@ ja:
     more: 続き
     movements: 取引履歴
     next: 次へ
+    not_authorized: "この操作を行う権限がありません。"
     or: または
     promote: 管理者に昇格
     reason: 理由
@@ -295,9 +296,11 @@ ja:
     show: 表示
     source_destination: 送信元 / 送信先
     statistics: 統計
+    sure_delete_post: "この投稿を削除してもよろしいですか？"
     table:
       actions: 操作
     to: 送信先
+    toggle_navigation: "メニューの表示切り替え"
   inquiries:
     edit:
       submit: 変更リクエスト

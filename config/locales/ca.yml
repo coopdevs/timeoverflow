@@ -316,6 +316,7 @@ ca:
     more: Veure més
     movements: Moviments
     next: Següent
+    not_authorized: "No tens permís per fer aquesta acció."
     or: o
     promote: Convertir en administrador
     reason: Raó
@@ -326,9 +327,11 @@ ca:
     show: Mostrar
     source_destination: Origen/Destí
     statistics: Estadístiques
+    sure_delete_post: "Segur que vols eliminar aquesta publicació?"
     table:
       actions: Accions
     to: a
+    toggle_navigation: "Mostra o amaga el menú"
   inquiries:
     edit:
       submit: Canviar demanda

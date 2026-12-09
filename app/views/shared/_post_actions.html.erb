@@ -3,7 +3,7 @@
   <%= t "global.edit" %>
 <% end %>
 
-<%= link_to post, data: { method: :delete, confirm: "sure?" }, class: "btn btn-danger" do %>
+<%= link_to post, data: { method: :delete, confirm: t("global.sure_delete_post") }, class: "btn btn-danger" do %>
   <%= glyph :trash %>
   <%= t "global.delete" %>
 <% end %>

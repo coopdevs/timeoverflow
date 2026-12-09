@@ -316,6 +316,7 @@ eu:
     more: 'Gehiago ikusi  '
     movements: Mugimenduak
     next: Hurrengoa
+    not_authorized: "Ez duzu ekintza hau egiteko baimenik."
     or: 
     promote: Administratzaile bihurtu
     reason: Arrazoia
@@ -326,9 +327,11 @@ eu:
     show: Erakutsi
     source_destination: Jatorria/ helmuga
     statistics: Estatistika
+    sure_delete_post: "Ziur argitalpen hau ezabatu nahi duzula?"
     table:
       actions: Ekintzak
     to: ra
+    toggle_navigation: "Erakutsi edo ezkutatu menua"
   inquiries:
     edit:
       submit: Eskaera aldatu

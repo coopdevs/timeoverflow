@@ -327,6 +327,7 @@ es:
     more: Ver más
     movements: Movimientos
     next: Siguiente
+    not_authorized: "No tienes permiso para realizar esta acción."
     or: o
     promote: Convertir en administrador
     reason: Razón
@@ -337,9 +338,11 @@ es:
     show: Mostrar
     source_destination: Origen/Destino
     statistics: Estadísticas
+    sure_delete_post: "¿Seguro que quieres eliminar esta publicación?"
     table:
       actions: Acciones
     to: a
+    toggle_navigation: "Mostrar u ocultar el menú"
   inquiries:
     edit:
       submit: Cambiar demanda
