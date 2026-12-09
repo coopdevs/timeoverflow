@@ -21,15 +21,15 @@ RSpec.describe TransferSourcesOptions do
         .to eq(
           [
             [
-              "#{newer_member.member_uid} #{newer_member.class} #{newer_member}",
+              "#{newer_member.member_uid} #{newer_member.class.model_name.human} #{newer_member}",
               newer_member.account.id
             ],
             [
-              "#{member.member_uid} #{member.class} #{member}",
+              "#{member.member_uid} #{member.class.model_name.human} #{member}",
               member.account.id
             ],
             [
-              "#{organization.id} #{organization.class} #{organization}",
+              "#{organization.id} #{organization.class.model_name.human} #{organization}",
               organization.account.id
             ]
           ]

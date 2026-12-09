@@ -131,6 +131,21 @@ pl:
         few: Użytkownicy
         many: Użytkowników
         other: Użytkownicy
+      document:
+        one: Dokument
+        few: Dokumenty
+        many: Dokumentów
+        other: Dokumenty
+      petition:
+        one: Prośba o dołączenie
+        few: Prośby o dołączenie
+        many: Próśb o dołączenie
+        other: Prośby o dołączenie
+      member:
+        one: Członek
+        few: Członkowie
+        many: Członków
+        other: Członkowie
   application:
     landing:
       button: Wejdź
@@ -353,6 +368,7 @@ pl:
   inquiries:
     edit:
       submit: Zapisz poszukiwanie
+      edit: Edytuj
     index:
       new_inquiry: Nowe ogłoszenie „szukam”
     new:
@@ -411,6 +427,7 @@ pl:
   offers:
     edit:
       submit: Zapisz ofertę
+      edit: Edytuj
     index:
       by_category: Według kategorii
       by_tag: Według tagu
@@ -434,6 +451,9 @@ pl:
       give_time: Przelej godziny do
     index:
       member_count: Liczba członków
+      city: Miejscowość
+      neighborhood: Dzielnica
+      web: Strona WWW
     new:
       new: Nowy bank czasu
     show:
@@ -590,7 +610,10 @@ pl:
         other: "%{count} minuty"
     new:
       error_amount: Liczba godzin musi być większa od zera
+      give_time: "Przelew godzin – odbiorca:"
   users:
+    manage:
+      actions: Działania
     avatar:
       change_your_image: Zmień zdjęcie
       crop_the_image: Przytnij zdjęcie
@@ -646,6 +669,7 @@ pl:
       quantity: Ilość
       reason: Powód
       user_no: 'Nr członka:'
+      superadmin: Administrator systemu
     user_rows:
       activate: Aktywuj
       active_warning: Zmienisz status konta użytkownika %{user}
