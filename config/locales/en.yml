@@ -115,6 +115,15 @@ en:
       user:
         one: User
         other: Users
+      document:
+        one: Document
+        other: Documents
+      petition:
+        one: Application
+        other: Applications
+      member:
+        one: Member
+        other: Members
   application:
     landing:
       button: Enter
@@ -331,6 +340,7 @@ en:
   inquiries:
     edit:
       submit: Change request
+      edit: Edit
     index:
       new_inquiry: New request
     new:
@@ -389,6 +399,7 @@ en:
   offers:
     edit:
       submit: Change offer
+      edit: Edit
     index:
       by_category: By category
       by_tag: By Tag
@@ -412,6 +423,9 @@ en:
       give_time: Give time to
     index:
       member_count: Number of users
+      city: City
+      neighborhood: Neighborhood
+      web: Website
     new:
       new: New bank
     show:
@@ -564,7 +578,10 @@ en:
         other: "%{count} minutes"
     new:
       error_amount: Time must be greater than 0
+      give_time: Give time to
   users:
+    manage:
+      actions: Actions
     avatar:
       change_your_image: Change your image
       crop_the_image: Crop the image
@@ -619,6 +636,7 @@ en:
       quantity: Quantity
       reason: Reason
       user_no: 'User #:'
+      superadmin: System Administrator
     user_rows:
       activate: Activate
       active_warning: You are going to change user account status for %{user}

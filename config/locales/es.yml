@@ -115,6 +115,15 @@ es:
       user:
         one: Usuario
         other: Usuarios
+      document:
+        one: Documento
+        other: Documentos
+      petition:
+        one: Solicitud
+        other: Solicitudes
+      member:
+        one: Miembro
+        other: Miembros
   application:
     landing:
       button: Entra
@@ -334,6 +343,7 @@ es:
   inquiries:
     edit:
       submit: Cambiar demanda
+      edit: Editar
     index:
       new_inquiry: Nueva demanda
     new:
@@ -394,6 +404,7 @@ es:
   offers:
     edit:
       submit: Cambiar oferta
+      edit: Editar
     index:
       by_category: Por categoría
       by_tag: Por etiqueta
@@ -417,6 +428,9 @@ es:
       give_time: Dar Tiempo a
     index:
       member_count: Número de usuarios
+      city: Ciudad
+      neighborhood: Barrio
+      web: Web
     new:
       new: Nuevo banco
     show:
@@ -569,7 +583,10 @@ es:
         other: "%{count} minutos"
     new:
       error_amount: 'El tiempo debe ser mayor que 0 '
+      give_time: Dar tiempo a
   users:
+    manage:
+      actions: Acciones
     avatar:
       change_your_image: Cambia tu imagen
       crop_the_image: Recortar la imagen
@@ -624,6 +641,7 @@ es:
       quantity: Cantidad
       reason: Razón
       user_no: 'Nº Usuario:'
+      superadmin: Administrador del sistema
     user_rows:
       activate: Activar
       active_warning: Va a cambiar el estado de la cuenta del usuario %{user}
