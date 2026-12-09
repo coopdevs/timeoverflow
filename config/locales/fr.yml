@@ -461,12 +461,14 @@ fr:
       title: L'application conçue par et pour
       title2: Banques de temps
   petitions:
+    accept: Accepter
     application_sent: Demande d'inscription envoyée avec succès
     application_sent_body: Bonjour! votre demande d'inscription à %{organization_name}
       a bien été envoyée.
     application_status: Demande d'inscription %{status}
     applications: Demandes d'inscription
     apply: Demander à nous rejoindre
+    decline: Décliner
     new: Nouvelle demande d'inscription
     new_body: Bonjour, %{username} vient de demander à rejoindre la Banque de Temps
       %{organization_name}. Vous pouvez accéder %{here_link} pour accepter ou rejeter

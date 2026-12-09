@@ -52,6 +52,19 @@ RSpec.describe PetitionsController do
       expect(assigns(:users)).to include(user)
     end
 
+    context 'with views' do
+      render_views
+
+      it 'labels the buttons to accept or decline the application' do
+        login(admin.user)
+
+        get :manage
+
+        # Both buttons are capitalized verbs (the default locale is es)
+        expect(response.body).to include('>Aceptar</a>', '>Rechazar</a>')
+      end
+    end
+
     it 'as non-admin: not authorized' do
       login(non_admin.user)
 

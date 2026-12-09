@@ -500,12 +500,14 @@ pl:
       title: Program stworzony przez i dla
       title2: banków czasu
   petitions:
+    accept: Przyjmij
     application_sent: Prośba została wysłana
     application_sent_body: Dzień dobry! Twoja prośba o dołączenie do %{organization_name}
       została wysłana.
     application_status: Prośba %{status}
     applications: Prośby o dołączenie
     apply: Poproś o dołączenie
+    decline: Odrzuć
     new: Nowa prośba o dołączenie
     new_body: Dzień dobry, %{username} prosi o dołączenie do banku czasu %{organization_name}.
       Możesz wejść %{here_link}, aby przyjąć albo odrzucić prośbę. Po przyjęciu prośby

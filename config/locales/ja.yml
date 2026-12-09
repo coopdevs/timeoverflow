@@ -418,11 +418,13 @@ ja:
       title: 
       title2: タイムバンク
   petitions:
+    accept: 承認
     application_sent: 申請は正常に送信されました
     application_sent_body: こんにちは！ %{organization_name}への申請は正常に送信されました。
     application_status: 申請%{status}
     applications: 申請
     apply: 参加を申し込む
+    decline: 却下
     new: 新い申請
     new_body: こんにちは。 %{username}が%{organization_name}タイムバンクへの参加をリクエストしました。リクエストを承認または拒否するには、
       %{here_link}を入力してください。リクエストを承認すると、ユーザーは自動的にユーザーリストに表示されます。

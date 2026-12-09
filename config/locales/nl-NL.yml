@@ -463,12 +463,14 @@ nl-NL:
       title: De software is ontworpen door en voor
       title2: Tijdbanken
   petitions:
+    accept: Accepteren
     application_sent: Aanvraag correct verzonden
     application_sent_body: Hallo! Uw sollicitatie bij %{organization_name} is correct
       verzonden.
     application_status: Aanvraag %{status}
     applications: Aanvragen
     apply: Aanmelden
+    decline: Weigeren
     new: Nieuwe aanvraag
     new_body: Hallo, %{username} heeft zojuist een verzoek ingediend om lid te worden
       van %{organization_name} Tijdbank. U kunt %{here_link} invoeren om het verzoek

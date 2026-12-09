@@ -476,6 +476,7 @@ es:
       title: El software diseñado por y para
       title2: los Bancos de Tiempo
   petitions:
+    accept: Aceptar
     application_sent: Solicitud enviada correctamente
     application_sent_body: Hola! Tu solicitud a %{organization_name}  se ha enviado
       correctamente. Alguien del equipo del banco de tiempo se pondrá en contacto
@@ -483,6 +484,7 @@ es:
     application_status: Solicitud %{status}
     applications: Solicitudes
     apply: Solicita unirte
+    decline: Rechazar
     new: Nueva solicitud
     new_body: Hola, %{username} acaba de solicitar unirse al Banco de Tiempo %{organization_name}.
       Puedes entrar %{here_link} para aceptar o rechazar la solicitud. Una vez que
