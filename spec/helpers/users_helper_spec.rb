@@ -8,5 +8,11 @@ RSpec.describe UsersHelper do
       expect(helper.phone_to('+34 600 11 22 33'))
         .to eq('<a href="tel:+34600112233">+34 600 11 22 33</a>')
     end
+
+    it 'renders nothing when there is no phone' do
+      expect(helper.phone_to(nil)).to be_nil
+      expect(helper.phone_to('')).to be_nil
+      expect(helper.phone_to('  ')).to be_nil
+    end
   end
 end
