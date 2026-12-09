@@ -472,12 +472,14 @@ en:
       title: The software designed by and for
       title2: Time Banks
   petitions:
+    accept: Accept
     application_sent: Application sent correctly
     application_sent_body: Hello! your application to %{organization_name} has been
       sent correctly.
     application_status: Application %{status}
     applications: Applications
     apply: Apply to join
+    decline: Decline
     new: New Application
     new_body: Hello, %{username} has just requested to join %{organization_name} Timebank.
       You can enter %{here_link} to accept or reject the request. Once you accept

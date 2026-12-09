@@ -460,6 +460,7 @@ ca:
       title: El software disenyat per i per
       title2: als Bancs de Temps
   petitions:
+    accept: Acceptar
     application_sent: Sol·licitud enviada correctament
     application_sent_body: Hola! La teva sol·licitud a %{organization_name} s'ha enviat
       correctament. Algú de l'equip del banc de temps es posarà en contacte amb tu
@@ -467,6 +468,7 @@ ca:
     application_status: Sol·licitud %{status}
     applications: Sol·licituds
     apply: Sol·licita unir-te
+    decline: Rebutjar
     new: Nova sol·licitud
     new_body: Hola, %{username} acaba de sol·licitar unir-se al Banc de Temps %{organization_name}.
       Pots accedir %{here_link} per acceptar o rebutjar la sol·licitud. Un cop acceptis

@@ -461,6 +461,7 @@ gl:
       title: O software deseñado por e para
       title2: Bancos de tempo
   petitions:
+    accept: Aceptar
     application_sent: 
     application_sent_body: 
     application_status: 
