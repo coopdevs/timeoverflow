@@ -1,7 +1,7 @@
 <div class="member-card__wrapper">
   <div class="member-card">
     <div class="member-card__header">
-      <div class="member-card__header__avatar"><%= image_tag avatar_url(member.user, 48) %></div>
+      <div class="member-card__header__avatar"><%= image_tag avatar_url(member.user, 48), alt: "" %></div>
       <div class="member-card__header__text">
         <h4><%= member.link_to_self %></h4>
         <div class="member-card__header__text__activity">
@@ -32,13 +32,13 @@
       <div class="member-card__body__items">
         <% if member.phone.present? %>
           <div class="member-card__body__item">
-            <span class="glyphicon glyphicon-earphone"></span>
+            <span class="glyphicon glyphicon-earphone" aria-hidden="true"></span>
             <%= phone_to member.phone %>
           </div>
         <% end %>
         <% if member.mail_to.present? %>
           <div class="member-card__body__item">
-            <span class="glyphicon glyphicon-envelope"></span>
+            <span class="glyphicon glyphicon-envelope" aria-hidden="true"></span>
             <%= member.mail_to %>
           </div>
         <% end %>

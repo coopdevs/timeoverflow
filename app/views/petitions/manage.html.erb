@@ -43,7 +43,7 @@
               <th><%= User.human_attribute_name(:phone) %></th>
               <% if @status == 'pending' %>
                 <th>
-                  <span class="glyphicon glyphicon-hand-down"></span>
+                  <span class="glyphicon glyphicon-hand-down" aria-hidden="true"></span>
                   <%= t("global.table.actions") %>
                 </th>
               <% end %>
@@ -53,7 +53,7 @@
             <% @users.each do |user| %>
               <%= content_tag(:tr) do %>
                 <% petition = user.petitions.where(organization_id: current_organization.id).last %>
-                <td><%= image_tag avatar_url(user.user) %></td>
+                <td><%= image_tag avatar_url(user.user), alt: "" %></td>
                 <td><%= user.id %></td>
                 <td><%= user.username %></td>
                 <td><%= user.email %></td>
