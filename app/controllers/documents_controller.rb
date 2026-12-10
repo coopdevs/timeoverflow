@@ -14,7 +14,7 @@ class DocumentsController < ApplicationController
 
   def find_document_or_missing
     Document.find params[:id]
-  rescue ActiveRecord::NotFound
+  rescue ActiveRecord::RecordNotFound
     Document.new(title: "Missing document", content: "Available very soon")
   end
 end
