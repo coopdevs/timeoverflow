@@ -1,5 +1,5 @@
 class Event < ApplicationRecord
-  enum action: { created: 0, updated: 1 }
+  enum :action, { created: 0, updated: 1 }
 
   belongs_to :post, optional: true
   belongs_to :member, optional: true

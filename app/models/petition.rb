@@ -1,7 +1,7 @@
 class Petition < ApplicationRecord
   DEFAULT_STATUS = "pending"
 
-  enum status: %i[pending accepted declined], _default: DEFAULT_STATUS
+  enum :status, %i[pending accepted declined], default: DEFAULT_STATUS
 
   belongs_to :user
   belongs_to :organization
