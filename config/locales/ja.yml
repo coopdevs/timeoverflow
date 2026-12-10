@@ -304,6 +304,7 @@ ja:
   inquiries:
     edit:
       submit: 変更リクエスト
+      edit: "編集"
     index:
       new_inquiry: 新規リクエストする
     new:
@@ -359,6 +360,7 @@ ja:
   offers:
     edit:
       submit: オファーを変更する
+      edit: "編集"
     index:
       by_category: カテゴリー別
       by_tag: タグ別
@@ -389,6 +391,9 @@ ja:
       give_time: 時間を与える
     index:
       member_count: ユーザー数
+      city: "市区町村"
+      neighborhood: "地区"
+      web: "ウェブサイト"
     new:
       new: 新しい銀行
     show:
@@ -532,6 +537,7 @@ ja:
         other: "%{count}分"
     new:
       error_amount: '時間は0より大きくなければなりません '
+      give_time: "時間を渡す相手:"
   users:
     avatar:
       change_your_image: イメージを変える
@@ -583,6 +589,7 @@ ja:
       quantity: 量
       reason: 理由
       user_no: 'ユーザー＃:'
+      superadmin: "システム管理者"
     user_rows:
       activate: 有効にする
       active_warning: "%{user}のユーザーアカウントのステータスを変更します"
@@ -591,6 +598,8 @@ ja:
       delete_membership: メンバーシップを削除する
       manage_warning: ユーザー%{user}の権限を変更します
       sure_delete: "%{organization_name}からメンバーシップを削除してもよろしいですか?"
+    manage:
+      actions: "操作"
   views:
     pagination:
       first: 最初

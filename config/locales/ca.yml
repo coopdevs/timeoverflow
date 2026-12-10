@@ -338,6 +338,7 @@ ca:
   inquiries:
     edit:
       submit: Canviar demanda
+      edit: "Edita"
     index:
       new_inquiry: Nova demanda
     new:
@@ -397,6 +398,7 @@ ca:
   offers:
     edit:
       submit: Canviar Oferta
+      edit: "Edita"
     index:
       by_category: Per categoria
       by_tag: Per etiqueta
@@ -427,6 +429,9 @@ ca:
       give_time: Donar Temps a
     index:
       member_count: Nombre d'usuaris
+      city: "Ciutat"
+      neighborhood: "Barri"
+      web: "Web"
     new:
       new: Nou banc
     show:
@@ -582,6 +587,7 @@ ca:
         other: "%{count} minuts"
     new:
       error_amount: "El temps ha de ser d'almenys 1 minut, en minuts sencers"
+      give_time: "Dona temps a"
   users:
     avatar:
       change_your_image: Canvia la teva imatge
@@ -637,6 +643,7 @@ ca:
       quantity: Quantitat
       reason: Raó
       user_no: 'núm. Usuari:'
+      superadmin: "Administrador del sistema"
     user_rows:
       activate: Activar
       active_warning: Vas a canviar l'estat del compte de l'usuari %{user}
@@ -645,6 +652,8 @@ ca:
       delete_membership: Elimina pertinença
       manage_warning: Vas a canviar els privilegis de l'usuari %{user}
       sure_delete: Estàs segur que vols sortir de %{organization_name}?
+    manage:
+      actions: "Accions"
   views:
     pagination:
       first: "&laquo; Primera"

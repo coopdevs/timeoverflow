@@ -59,7 +59,7 @@ pt-BR:
         alt_phone: Telefone alternativo
         created_at: Criado
         date_of_birth: Data de nascimento
-        deactivated: 
+        deactivated: "Desativado"
         description: Descrição
         email: E-mail
         gender: Gênero
@@ -67,7 +67,7 @@ pt-BR:
         notifications: Receber notificações
         organization: Organização
         phone: Telefone
-        postcode: 
+        postcode: "CEP"
         push_notifications: Receber notificações pelo celular
         registration_date: Data de ingresso
         registration_number: Código do usuário
@@ -147,7 +147,7 @@ pt-BR:
       reports: Informes
       sign_out: Desconectar
       statistics: Estatísticas
-      statistics_all_transfers: 
+      statistics_all_transfers: "Todas as transferências"
       stats: Estatísticas
       tags: Etiquetas
       type_of_swaps: Tipos de trocas
@@ -304,11 +304,11 @@ pt-BR:
     delete: Apagar
     demote: Converter em usuário normal
     edit: Modificar
-    enter_to_timebank: 
+    enter_to_timebank: "Entrar no banco de tempo"
     filter: Filtro
     from: De
     give_time: Transferir tempo
-    here: 
+    here: "aqui"
     home: Início
     information: Informação
     locales_header: Trocar idioma
@@ -317,13 +317,13 @@ pt-BR:
     movements: Movimentos
     next: Próximo
     not_authorized: "Você não tem permissão para realizar esta ação."
-    or: 
+    or: "ou"
     promote: Converter em administrador
     reason: Razão
     required_field: "* Campo obrigatório"
     save: Guardar
     search: Pesquisar
-    search_location: 
+    search_location: "Buscar por localidade"
     show: Mostrar
     source_destination: Origem/Destino
     statistics: Estatísticas
@@ -335,6 +335,7 @@ pt-BR:
   inquiries:
     edit:
       submit: Trocar demanda
+      edit: "Editar"
     index:
       new_inquiry: Nova demanda
     new:
@@ -342,12 +343,12 @@ pt-BR:
   layouts:
     application:
       about: Sobre TimeOverflow
-      bdtnear: 
+      bdtnear: "Buscar banco de tempo"
       edit_org: Modificar %{organization}
       edit_profile: Modificar meu perfil
       help: Ajuda
       login: Entre
-      manage_memberships: 
+      manage_memberships: "Gerenciar associações"
       no_memberhsip_warning: Seu registro será concluído assim que você solicitar
         <a href="%{link}">entrar em um Banco de Tempo</a> e o Banco de Tempo aceitar
         sua solicitação. Se você não solicitar entrada em um Banco de Tempo dentro
@@ -394,6 +395,7 @@ pt-BR:
   offers:
     edit:
       submit: Trocar oferta
+      edit: "Editar"
     index:
       by_category: Por categoria
       by_tag: Por etiqueta
@@ -424,11 +426,14 @@ pt-BR:
       give_time: Dar Tempo a
     index:
       member_count: Número de usuários
+      city: "Cidade"
+      neighborhood: "Bairro"
+      web: "Site"
     new:
       new: Novo banco
     show:
       contact_information: Informação de contato
-      join_timebank: 
+      join_timebank: "Não hesite em entrar em contato com o banco de tempo para participar ou tirar dúvidas."
   pages:
     about:
       app-mobile: Aplicativo móvel
@@ -470,10 +475,10 @@ pt-BR:
   petitions:
     accept: Aceitar
     application_sent: 
-    application_sent_body: 
-    application_status: 
-    applications: 
-    apply: 
+    application_sent_body: "Olá! Seu pedido para %{organization_name} foi enviado corretamente."
+    application_status: "Pedido %{status}"
+    applications: "Pedidos"
+    apply: "Pedir para participar"
     new: 
     new_body: Olá, %{username} acabou de solicitar entrada no Banco de Tempo %{organization_name}.
       Você pode acessar %{here_link} para aceitar ou rejeitar a solicitação. Assim
@@ -483,14 +488,15 @@ pt-BR:
       accepted: 
       declined: 
       pending: 
-      sent: 
-    status_applications: 
+      sent: "enviado"
+    status_applications: "Pedidos: %{status}"
+    decline: "Recusar"
   posts:
     show:
       info: Este %{type} pertence a %{organization}.
   reports:
     download: Baixar
-    download_all: 
+    download_all: "Baixar tudo"
   shared:
     movements:
       delete_reason: Tem certeza de que quer apagar este comentário?
@@ -575,14 +581,15 @@ pt-BR:
         other: "%{count} minutos"
     new:
       error_amount: O tempo deve ser maior que 0
+      give_time: "Dar tempo a"
   users:
     avatar:
-      change_your_image: 
-      crop_the_image: 
-      max_size_warning: 
+      change_your_image: "Altere sua imagem"
+      crop_the_image: "Recortar a imagem"
+      max_size_warning: "A imagem é grande demais, o máximo permitido é %{size}MB"
     confirm_email:
-      email_sent: 
-      please: 
+      email_sent: "Um e-mail foi enviado para %{email}. Depois de confirmar, você poderá pedir para participar de qualquer organização."
+      please: "Por favor, confirme o e-mail"
     edit:
       edit_user: Trocar usuário
     form:
@@ -590,12 +597,12 @@ pt-BR:
     give_time:
       give_time: Dar Tempo a
     index:
-      account_deactivated: 
+      account_deactivated: "Sua conta foi desativada neste banco de tempo"
       actions: Ações
       active_warning: Você mudará o status da conta para %{username}
       cancel_warning: Você deletará a conta do Banco de Tempo %{username}
       create: Criar novo usuário
-      deactivated_warning: 
+      deactivated_warning: "Se você acha que sua conta pode ter sido desativada por engano, entre em contato com a administração usando as informações abaixo."
       manage_warning: Você mudará privilégios para o usuário %{username}
       members: Membros
       user_created: Usuário %{uid} %{name} guardado
@@ -619,7 +626,7 @@ pt-BR:
       from_to: Origem/Destino
       inactive: "(Inativo)"
       inactive_user: O usuário não está ativo
-      invalid_format: 
+      invalid_format: "Formato inválido, escolha \".jpg\", \".jpeg\" ou \".png\"."
       phone:
         one: Telefone
         other: Telefones
@@ -627,14 +634,17 @@ pt-BR:
       quantity: Quantidade
       reason: Razão
       user_no: 'Nº de Usuário:'
+      superadmin: "Administrador do sistema"
     user_rows:
       activate: Ativar
       active_warning: Mudará o estado da conta do usuário %{user}
       cancel_warning: Eliminará o usuário do banco %{user}
       deactivate: Desativar
-      delete_membership: 
+      delete_membership: "Excluir associação"
       manage_warning: Mudará os privilégios do usuário %{user}
-      sure_delete: 
+      sure_delete: "Tem certeza de que deseja deixar de ser membro de %{organization_name}?"
+    manage:
+      actions: "Ações"
   views:
     pagination:
       first: "&laquo; Primeira"

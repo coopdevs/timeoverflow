@@ -59,7 +59,7 @@ gl:
         alt_phone: Teléfono alternativo
         created_at: Creado
         date_of_birth: Data de nacemento
-        deactivated: 
+        deactivated: "Desactivado"
         description: Descrición
         email: Correo electrónico
         gender: Xénero
@@ -67,7 +67,7 @@ gl:
         notifications: Recibir notificacións por correo electrónico
         organization: Organización
         phone: Teléfono
-        postcode: 
+        postcode: "Código postal"
         push_notifications: Recibir notificacións móbiles
         registration_date: Data de rexistro
         registration_number: Código de persoa usuaria
@@ -147,7 +147,7 @@ gl:
       reports: Informes
       sign_out: Saír
       statistics: Estatísticas
-      statistics_all_transfers: 
+      statistics_all_transfers: "Todas as transferencias"
       stats: Estatísticas
       tags: Etiquetas
       type_of_swaps: Tipo de transaccións
@@ -304,11 +304,11 @@ gl:
     delete: Eliminar
     demote: Degradar a usuario/a normal
     edit: Actualización
-    enter_to_timebank: 
+    enter_to_timebank: "Entrar no banco de tempo"
     filter: Filtro
     from: Desde
     give_time: Transferencia de tempo
-    here: 
+    here: "aquí"
     home: Inicio
     information: Información
     locales_header: cambiar o idioma
@@ -317,13 +317,13 @@ gl:
     movements: Transaccións
     next: Próximo
     not_authorized: "Non tes permiso para realizar esta acción."
-    or: 
+    or: "ou"
     promote: Promover á persoa administradora
     reason: Razón
     required_field: "* Campo obrigatorio"
     save: Gardar
     search: Busca
-    search_location: 
+    search_location: "Buscar por localidade"
     show: Amosar
     source_destination: Dende/ata
     statistics: Estatísticas
@@ -335,6 +335,7 @@ gl:
   inquiries:
     edit:
       submit: Cambiar consulta
+      edit: "Editar"
     index:
       new_inquiry: Nova Demanda
     new:
@@ -342,12 +343,12 @@ gl:
   layouts:
     application:
       about: Sobre TimeOverflow
-      bdtnear: 
+      bdtnear: "Buscar banco de tempo"
       edit_org: Actualización %{organization}
       edit_profile: Actualiza o meu perfil
       help: Axuda
       login: Acceder
-      manage_memberships: 
+      manage_memberships: "Xestionar membresías"
       no_memberhsip_warning: O teu rexistro completarase unha vez que solicites <a
         href="%{link}">unirte a un Banco de Tempo</a> e o Banco de Tempo acepte a
         túa solicitude. Se non solicitas unirte a un Banco de Tempo dentro de 30 días,
@@ -394,6 +395,7 @@ gl:
   offers:
     edit:
       submit: Cambiar oferta
+      edit: "Editar"
     index:
       by_category: Por categoría
       by_tag: Por etiqueta
@@ -424,11 +426,14 @@ gl:
       give_time: Dele tempo
     index:
       member_count: Número de persoas usuarias
+      city: "Cidade"
+      neighborhood: "Barrio"
+      web: "Web"
     new:
       new: Novo banco
     show:
       contact_information: Información de contacto
-      join_timebank: 
+      join_timebank: "Non dubides en contactar co banco de tempo para unirte ou para resolver dúbidas."
   pages:
     about:
       app-mobile: Aplicación móbil
@@ -473,24 +478,25 @@ gl:
   petitions:
     accept: Aceptar
     application_sent: 
-    application_sent_body: 
-    application_status: 
-    applications: 
-    apply: 
+    application_sent_body: "Ola! A túa solicitude a %{organization_name} enviouse correctamente."
+    application_status: "Solicitude %{status}"
+    applications: "Solicitudes"
+    apply: "Solicitar unirse"
     new: 
-    new_body: 
+    new_body: "Ola, %{username} acaba de solicitar unirse ao banco de tempo %{organization_name}. Podes entrar %{here_link} para aceptar ou rexeitar a solicitude. Unha vez aceptada, a persoa aparecerá automaticamente na túa lista de usuarios."
     status:
       accepted: 
       declined: 
       pending: 
-      sent: 
-    status_applications: 
+      sent: "enviada"
+    status_applications: "Solicitudes: %{status}"
+    decline: "Rexeitar"
   posts:
     show:
       info: Este %{type} pertence a %{organization}.
   reports:
     download: Descarga
-    download_all: 
+    download_all: "Descargar todo"
   shared:
     movements:
       delete_reason: Estás seguro/a de borrar este comentario?
@@ -575,14 +581,15 @@ gl:
         other: "%{count} minutos"
     new:
       error_amount: O tempo debe ser superior a 0
+      give_time: "Dar tempo a"
   users:
     avatar:
-      change_your_image: 
-      crop_the_image: 
-      max_size_warning: 
+      change_your_image: "Cambia a túa imaxe"
+      crop_the_image: "Recortar a imaxe"
+      max_size_warning: "A imaxe é demasiado grande, o máximo permitido é %{size}MB"
     confirm_email:
-      email_sent: 
-      please: 
+      email_sent: "Enviouse un correo a %{email}. Cando o confirmes poderás solicitar unirte a calquera organización."
+      please: "Por favor, confirma o correo electrónico"
     edit:
       edit_user: Actualizar persoa usuaria
     form:
@@ -590,12 +597,12 @@ gl:
     give_time:
       give_time: Dálle tempo
     index:
-      account_deactivated: 
+      account_deactivated: "A túa conta foi desactivada neste banco de tempo"
       actions: Accións
       active_warning: Vas cambiar o estado da conta de usuario/a %{username}
       cancel_warning: Vas borrar a conta do Banco de tempo para o usuario/a %{username}
       create: Crea unha nova persoa usuaria
-      deactivated_warning: 
+      deactivated_warning: "Se cres que a túa conta puido ser desactivada por erro, contacta coa administración coa información que aparece a continuación."
       manage_warning: Vas cambiar privilexios para o usuario/a %{username}
       members: Persoas usuarias
       user_created: O usuario/a %{uid} %{name} gardouse
@@ -619,7 +626,7 @@ gl:
       from_to: De / Para
       inactive: "(Inactivo/a)"
       inactive_user: A persoa usuaria non está activa
-      invalid_format: 
+      invalid_format: "Formato non válido, escolle \".jpg\", \".jpeg\" ou \".png\"."
       phone:
         one: Teléfono
         other: Teléfonos
@@ -627,14 +634,17 @@ gl:
       quantity: Cantidade
       reason: Razón
       user_no: 'Usuario/a #:'
+      superadmin: "Administrador do sistema"
     user_rows:
       activate: Activar
       active_warning: Vas cambiar o estado da conta de usuario/a para %{user}
       cancel_warning: Vas borrar a conta do Banco de tempo para o usuario/a %{user}
       deactivate: Desactivar
-      delete_membership: 
+      delete_membership: "Borrar membresía"
       manage_warning: Vas cambiar privilexios para o usuario/a %{user}
-      sure_delete: 
+      sure_delete: "Seguro que queres deixar de ser membro de %{organization_name}?"
+    manage:
+      actions: "Accións"
   views:
     pagination:
       first: Primeira

@@ -67,7 +67,7 @@ eu:
         notifications: Jaso eposta jakinarazpenak
         organization: Erakundea
         phone: Telefonoa
-        postcode: 
+        postcode: "Posta kodea"
         push_notifications: Jaso jakinarazpenak sakelakoan
         registration_date: Erregistratze-da
         registration_number: Erabiltzaile kodea
@@ -308,7 +308,7 @@ eu:
     filter: Iragazkia
     from: tik
     give_time: Denbora eman
-    here: 
+    here: "hemen"
     home: Hasiera
     information: Informazioa
     locales_header: Hizkuntza aldatu
@@ -317,13 +317,13 @@ eu:
     movements: Mugimenduak
     next: Hurrengoa
     not_authorized: "Ez duzu ekintza hau egiteko baimenik."
-    or: 
+    or: "edo"
     promote: Administratzaile bihurtu
     reason: Arrazoia
     required_field: Derrigorrez bete beharrekoa
     save: Gorde
     search: Bilatu
-    search_location: 
+    search_location: "Bilatu kokapenaren arabera"
     show: Erakutsi
     source_destination: Jatorria/ helmuga
     statistics: Estatistika
@@ -335,6 +335,7 @@ eu:
   inquiries:
     edit:
       submit: Eskaera aldatu
+      edit: "Editatu"
     index:
       new_inquiry: Eskaera berria
     new:
@@ -342,12 +343,12 @@ eu:
   layouts:
     application:
       about: TimeOverflowri buruz
-      bdtnear: 
+      bdtnear: "Bilatu denbora-bankua"
       edit_org: " %{organization} aldaketak egin"
       edit_profile: Nire profila aldatu
       help: Laguntza
       login: Sartu
-      manage_memberships: 
+      manage_memberships: "Kudeatu kide izateak"
       no_memberhsip_warning: Zure erregistroa osatuko da <a href="%{link}">Denbora
         Banku batera sartzeko</a> eskaera egin eta Denbora Bankuak zure eskaera onartzen
         duenean. 30 eguneko epean Denbora Banku batera sartzeko eskaerarik egiten
@@ -395,6 +396,7 @@ eu:
   offers:
     edit:
       submit: Eskaintza aldatu
+      edit: "Editatu"
     index:
       by_category: Gaika
       by_tag: Etiketaren arabera
@@ -425,11 +427,14 @@ eu:
       give_time: Denbora eman honi
     index:
       member_count: Erabiltzaile kopurua
+      city: "Hiria"
+      neighborhood: "Auzoa"
+      web: "Webgunea"
     new:
       new: Banku berria
     show:
       contact_information: kontaktuaren informazioa
-      join_timebank: 
+      join_timebank: "Ez izan zalantzarik denbora-bankuarekin harremanetan jartzeko, bertan sartzeko edo zalantzak argitzeko."
   pages:
     about:
       app-mobile: Mugikorrerako Appa
@@ -472,24 +477,25 @@ eu:
   petitions:
     accept: Onartzen dut
     application_sent: 
-    application_sent_body: 
-    application_status: 
-    applications: 
-    apply: 
+    application_sent_body: "Kaixo! Zure eskaera %{organization_name}(e)ra behar bezala bidali da."
+    application_status: "Eskaera: %{status}"
+    applications: "Eskaerak"
+    apply: "Eskatu sartzea"
     new: 
-    new_body: 
+    new_body: "Kaixo, %{username}(e)k %{organization_name} denbora-bankuan sartzea eskatu berri du. %{here_link} sar zaitezke eskaera onartu edo baztertzeko. Eskaera onartzen duzunean, erabiltzailea zure erabiltzaileen zerrendan agertuko da automatikoki."
     status:
       accepted: 
       declined: 
       pending: 
-      sent: 
-    status_applications: 
+      sent: "bidalia"
+    status_applications: "Eskaerak: %{status}"
+    decline: "Baztertu"
   posts:
     show:
       info: "%{type} hau %{organization}(e)ri dagokio."
   reports:
     download: Jaitsi
-    download_all: 
+    download_all: "Deskargatu dena"
   shared:
     movements:
       delete_reason: Zihur zaude azalpen hau ezabatu nahi duzula?
@@ -574,14 +580,15 @@ eu:
         other: "%{count} minutu"
     new:
       error_amount: Denbora 0 baino handiagoa izan behar da
+      give_time: "Eman denbora honi:"
   users:
     avatar:
-      change_your_image: 
-      crop_the_image: 
-      max_size_warning: 
+      change_your_image: "Aldatu zure irudia"
+      crop_the_image: "Moztu irudia"
+      max_size_warning: "Irudia handiegia da, gehienez %{size}MB onartzen dira"
     confirm_email:
-      email_sent: 
-      please: 
+      email_sent: "Mezu bat bidali da %{email} helbidera. Berretsi ondoren edozein erakundetan sartzeko eskaera egin ahal izango duzu."
+      please: "Mesedez, berretsi helbide elektronikoa"
     edit:
       edit_user: Erabiltzailea aldatu
     form:
@@ -621,7 +628,7 @@ eu:
       from_to: Jatorria/ Helmuga
       inactive: "( Ez erabilgarri)"
       inactive_user: Erabiltzailea ez dago erabilgarri
-      invalid_format: 
+      invalid_format: "Formatu baliogabea, aukeratu \".jpg\", \".jpeg\" edo \".png\"."
       phone:
         one: Telefono zenbakia
         other: Telefono zenbakiak
@@ -629,14 +636,17 @@ eu:
       quantity: Kantitatea
       reason: Arrazoia
       user_no: Erabiltzaile zenbakia
+      superadmin: "Sistemaren administratzailea"
     user_rows:
       activate: Martxan jarri
       active_warning: " %{user} erabiltzailearen kontuaren egoera aldatuko duzu"
       cancel_warning: " %{user} erabiltzailea D bankutik ezabatuko duzu"
       deactivate: Desaktibatu
-      delete_membership: 
+      delete_membership: "Ezabatu kide izatea"
       manage_warning: "%{user} erabiltzailearen onurak aldatuko dituzu"
-      sure_delete: 
+      sure_delete: "Ziur zaude %{organization_name}(e)ko kide izateari utzi nahi diozula?"
+    manage:
+      actions: "Ekintzak"
   views:
     pagination:
       first: Lehenengoa
