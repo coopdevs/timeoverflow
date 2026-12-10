@@ -26,6 +26,12 @@ RSpec.describe Event do
 
         it { expect(event).to_not be_valid }
       end
+
+      context 'has three resources' do
+        before { event.post = post; event.member = member; event.transfer = Fabricate(:transfer) }
+
+        it { expect(event).to_not be_valid }
+      end
     end
   end
 
