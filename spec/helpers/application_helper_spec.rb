@@ -20,6 +20,49 @@ RSpec.describe ApplicationHelper do
 
       expect(helper.avatar_url(user, 50)).to eq("https://www.gravatar.com/avatar/#{gravatar_id}.png?d=identicon&gravatar=hashed&set=set1&size=50x50")
     end
+
+    context 'with DEFAULT_AVATAR=initials' do
+      before do
+        allow(ENV).to receive(:fetch).and_call_original
+        allow(ENV).to receive(:fetch).with("DEFAULT_AVATAR", "gravatar").and_return("initials")
+      end
+
+      def svg_for(user, size = 50)
+        url = helper.avatar_url(user, size)
+        expect(url).to start_with("data:image/svg+xml;charset=utf-8,")
+        CGI.unescape(url.delete_prefix("data:image/svg+xml;charset=utf-8,"))
+      end
+
+      it 'returns a local picture with the initials instead of a gravatar url' do
+        user = Fabricate(:user, username: "anna nowak")
+        svg = svg_for(user)
+
+        expect(svg).to include(">AN</text>")
+        expect(svg).to include('width="50" height="50"')
+        expect(svg).not_to include("gravatar")
+      end
+
+      it 'uses the first letter of a single name and keeps accented letters' do
+        expect(svg_for(Fabricate(:user, username: "łucja"))).to include(">Ł</text>")
+      end
+
+      it 'uses a question mark when the name has no letters or digits' do
+        expect(svg_for(Fabricate(:user, username: "--"))).to include(">?</text>")
+      end
+
+      it 'gives the same user the same colour every time' do
+        user = Fabricate(:user, username: "anna nowak")
+
+        expect(helper.avatar_url(user, 50)).to eq(helper.avatar_url(user, 50))
+      end
+
+      it 'still returns the uploaded picture when there is one' do
+        user = Fabricate(:user)
+        user.avatar.attach(io: StringIO.new("png"), filename: "name.png", content_type: "image/png")
+
+        expect(helper.avatar_url(user, 50).class).to eq(ActiveStorage::VariantWithRecord)
+      end
+    end
   end
 
   describe 'seconds_to_hm' do
