@@ -367,6 +367,7 @@ es:
         <a href="%{link}">unirte a un Banco de Tiempo</a> y el Banco de Tiempo acepte
         tu solicitud. Si no solicitas unirte a un Banco de Tiempo dentro de 30 días,
         tu usuario será eliminado del sistema.
+      privacy_policy: Política de privacidad
     report:
       report_title: INFORME
   locales:

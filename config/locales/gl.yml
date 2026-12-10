@@ -352,6 +352,7 @@ gl:
         href="%{link}">unirte a un Banco de Tempo</a> e o Banco de Tempo acepte a
         túa solicitude. Se non solicitas unirte a un Banco de Tempo dentro de 30 días,
         o teu usuario será eliminado do sistema.
+      privacy_policy: Política de privacidade
     report:
       report_title: INFORME
   locales:

@@ -353,6 +353,7 @@ fr:
         demandé à <a href="%{link}">rejoindre une Banque de Temps</a> et que la Banque
         de Temps aura accepté votre demande. Si vous ne demandez pas à rejoindre une
         Banque de Temps dans les 30 jours, votre compte sera supprimé du système.
+      privacy_policy: Politique de confidentialité
     report:
       report_title: RAPPORT
   locales:
