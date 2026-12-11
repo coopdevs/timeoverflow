@@ -6,10 +6,34 @@ module ApplicationHelper
     current_organization || 'TimeOverflow'
   end
 
+  # Users without an uploaded picture get a Gravatar image by default.
+  # With DEFAULT_AVATAR=initials the picture is generated locally from the
+  # user's initials instead, so no e-mail hash is sent to gravatar.com.
   def avatar_url(user, size = 32)
-    user.avatar.attached? ?
-      user.avatar.variant(resize_to_fit: [size, size]) :
+    return user.avatar.variant(resize_to_fit: [size, size]) if user.avatar.attached?
+
+    if ENV.fetch("DEFAULT_AVATAR", "gravatar") == "initials"
+      initials_avatar_url(user, size)
+    else
       gravatar_url(user, size)
+    end
+  end
+
+  def initials_avatar_url(user, size = 32)
+    name = user.username.to_s
+    initials = name.scan(/[\p{L}\p{N}]+/).first(2).map { |word| word[0] }.join.upcase
+    initials = "?" if initials.empty?
+    hue = Digest::MD5.hexdigest(name).to_i(16) % 360
+
+    svg = <<~SVG.squish
+      <svg xmlns="http://www.w3.org/2000/svg" width="#{size}" height="#{size}" viewBox="0 0 100 100">
+      <rect width="100" height="100" fill="hsl(#{hue}, 45%, 30%)"/>
+      <text x="50" y="50" dy="0.35em" text-anchor="middle" fill="#fff"
+      font-family="sans-serif" font-size="42" font-weight="600">#{initials}</text>
+      </svg>
+    SVG
+
+    "data:image/svg+xml;charset=utf-8,#{ERB::Util.url_encode(svg)}"
   end
 
   def gravatar_url(user, size = 32)
