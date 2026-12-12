@@ -28,7 +28,7 @@
             <ul class="nav navbar-nav navbar-right d-md-none text-white">
               <% if current_user %>
                 <li class="nav-item mt-4">
-                  <%= image_tag avatar_url(current_user) %>
+                  <%= image_tag avatar_url(current_user), alt: "" %>
                   <%= current_user.email %>
                 </li>
                 <%= render 'application/menus/user_admin_menu_items' %>
