@@ -3,7 +3,8 @@
 # * is not a valid URL"), so every feature spec fails in its teardown.
 # Fall back to clearing all cookies, as Capybara does since
 # teamcapybara/capybara@0a1a87b (not released yet). The app does not use
-# localStorage. Remove this file once a Capybara release includes the fix.
+# localStorage. With a newer Capybara the patch is skipped and a reminder
+# to remove this file is printed once.
 require "capybara/selenium/driver"
 
 if Gem::Version.new(Capybara::VERSION) <= Gem::Version.new("3.40.0")
@@ -18,4 +19,6 @@ if Gem::Version.new(Capybara::VERSION) <= Gem::Version.new("3.40.0")
   end
 
   Capybara::Selenium::Driver::ChromeDriver.prepend(ChromeResetWithoutWildcardOrigin)
+else
+  warn "Capybara #{Capybara::VERSION} is installed: remove the Chrome 158 patch in spec/support/chrome_reset.rb"
 end
