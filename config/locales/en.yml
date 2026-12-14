@@ -365,6 +365,7 @@ en:
         to <a href="%{link}">join a Timebank</a> and the Timebank accepts your request.
         If you do not request to join a timebank within 30 days, your user will be
         deleted from the system.
+      privacy_policy: Privacy policy
     report:
       report_title: REPORT
   locales:

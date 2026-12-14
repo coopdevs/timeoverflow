@@ -51,6 +51,21 @@ module ApplicationHelper
     end
   end
 
+  # Footer links: an address set in the environment, otherwise a document
+  # with the label "help" or "privacy" added in the admin panel.
+  def help_url
+    ENV["HELP_URL"].presence || document_path_for("help") || "https://adbdt.org/contacta/"
+  end
+
+  def privacy_policy_url
+    ENV["PRIVACY_POLICY_URL"].presence || document_path_for("privacy")
+  end
+
+  def document_path_for(label)
+    document = Document.find_by(label: label, documentable_id: nil)
+    document_path(document) if document
+  end
+
   def tnc_path
     document_path(Document.terms_and_conditions || 0, modal: true)
   end

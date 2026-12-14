@@ -354,6 +354,7 @@ pt-BR:
         <a href="%{link}">entrar em um Banco de Tempo</a> e o Banco de Tempo aceitar
         sua solicitação. Se você não solicitar entrada em um Banco de Tempo dentro
         de 30 dias, seu usuário será excluído do sistema.
+      privacy_policy: Política de privacidade
     report:
       report_title: INFORME
   locales:

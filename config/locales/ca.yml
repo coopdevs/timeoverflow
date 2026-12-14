@@ -357,6 +357,7 @@ ca:
         <a href="%{link}">unir-te a un Banc de Temps</a> i el Banc de Temps accepti
         la teva sol·licitud. Si no sol·licites unir-te a un Banc de Temps en un termini
         de 30 dies, el teu usuari serà eliminat del sistema.
+      privacy_policy: Política de privadesa
     report:
       report_title: INFORME
   locales:

@@ -321,6 +321,7 @@ ja:
       manage_memberships: メンバーシップを管理する
       no_memberhsip_warning: <a href="%{link}">join a Timebank </a>  リクエストし、タイムバンクがリクエストを承認すると、登録が完了します。30
         日以内にタイムバンクへの参加をリクエストしない場合、ユーザーはシステムから削除されます。
+      privacy_policy: プライバシーポリシー
     report:
       report_title: 報告
   locales:
