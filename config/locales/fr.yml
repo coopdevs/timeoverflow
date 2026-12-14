@@ -317,6 +317,7 @@ fr:
     more: Plus
     movements: Échanges
     next: Suivant
+    not_authorized: "Vous n'avez pas l'autorisation d'effectuer cette action."
     or: ou
     promote: Convertir en administrateur
     reason: Raison
@@ -327,9 +328,11 @@ fr:
     show: Voir
     source_destination: Depuis/vers
     statistics: Statistiques
+    sure_delete_post: "Voulez-vous vraiment supprimer cette annonce ?"
     table:
       actions: Actions
     to: Vers
+    toggle_navigation: "Afficher ou masquer le menu"
   inquiries:
     edit:
       submit: Modifier la demande
@@ -362,6 +365,7 @@ fr:
     pt-BR: Portugais
     ja: 
     nl-NL: Néerlandais
+    pl: Polonais
   mailers_globals:
     footer:
       text: "%{organization_name} de"
@@ -405,6 +409,13 @@ fr:
   organization_notifier:
     member_deleted:
       body: L'utilisateur %{username} s'est désabonné de l'organisation.
+      subject: Adhésion supprimée - %{organization_name}
+    new_petition:
+      subject: Nouvelle demande - %{organization_name}
+    no_membership_warning:
+      subject: "N'oubliez pas de rejoindre une banque de temps"
+    petition_sent:
+      subject: Demande envoyée
     recent_posts:
       subject: Newsletter
       text1: 'Dernières offres publiées :'
@@ -460,12 +471,14 @@ fr:
       title: L'application conçue par et pour
       title2: Banques de temps
   petitions:
+    accept: Accepter
     application_sent: Demande d'inscription envoyée avec succès
     application_sent_body: Bonjour! votre demande d'inscription à %{organization_name}
       a bien été envoyée.
     application_status: Demande d'inscription %{status}
     applications: Demandes d'inscription
     apply: Demander à nous rejoindre
+    decline: Décliner
     new: Nouvelle demande d'inscription
     new_body: Bonjour, %{username} vient de demander à rejoindre la Banque de Temps
       %{organization_name}. Vous pouvez accéder %{here_link} pour accepter ou rejeter

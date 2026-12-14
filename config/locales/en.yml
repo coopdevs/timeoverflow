@@ -118,6 +118,15 @@ en:
       user:
         one: User
         other: Users
+      document:
+        one: Document
+        other: Documents
+      petition:
+        one: Application
+        other: Applications
+      member:
+        one: Member
+        other: Members
   application:
     landing:
       button: Enter
@@ -318,6 +327,7 @@ en:
     more: More
     movements: Transactions
     next: Next
+    not_authorized: "You are not authorized to perform this action."
     or: or
     promote: Promote to administrator
     reason: Reason
@@ -328,12 +338,15 @@ en:
     show: Show
     source_destination: From/to
     statistics: Statistics
+    sure_delete_post: "Are you sure you want to delete this post?"
     table:
       actions: Actions
     to: To
+    toggle_navigation: "Toggle navigation"
   inquiries:
     edit:
       submit: Change request
+      edit: Edit
     index:
       new_inquiry: New request
     new:
@@ -363,6 +376,7 @@ en:
     pt-BR: Portuguese
     ja: Japanese
     nl-NL: Dutch
+    pl: Polish
   mailers_globals:
     footer:
       text: "%{organization_name} from"
@@ -391,6 +405,7 @@ en:
   offers:
     edit:
       submit: Change offer
+      edit: Edit
     index:
       by_category: By category
       by_tag: By Tag
@@ -405,6 +420,13 @@ en:
   organization_notifier:
     member_deleted:
       body: User %{username} has unsubscribed from the organization.
+      subject: Membership deleted - %{organization_name}
+    new_petition:
+      subject: New application - %{organization_name}
+    no_membership_warning:
+      subject: Do not forget to join a Timebank
+    petition_sent:
+      subject: Application sent correctly
     recent_posts:
       subject: Newsletter
       text1: 'Latest offers published:'
@@ -414,6 +436,9 @@ en:
       give_time: Give time to
     index:
       member_count: Number of users
+      city: City
+      neighborhood: Neighborhood
+      web: Website
     new:
       new: New bank
     show:
@@ -460,12 +485,14 @@ en:
       title: The software designed by and for
       title2: Time Banks
   petitions:
+    accept: Accept
     application_sent: Application sent correctly
     application_sent_body: Hello! your application to %{organization_name} has been
       sent correctly.
     application_status: Application %{status}
     applications: Applications
     apply: Apply to join
+    decline: Decline
     new: New Application
     new_body: Hello, %{username} has just requested to join %{organization_name} Timebank.
       You can enter %{here_link} to accept or reject the request. Once you accept
@@ -566,7 +593,10 @@ en:
         other: "%{count} minutes"
     new:
       error_amount: "Time must be at least 1 minute, in whole minutes"
+      give_time: Give time to
   users:
+    manage:
+      actions: Actions
     avatar:
       change_your_image: Change your image
       crop_the_image: Crop the image
@@ -621,6 +651,7 @@ en:
       quantity: Quantity
       reason: Reason
       user_no: 'User #:'
+      superadmin: System Administrator
     user_rows:
       activate: Activate
       active_warning: You are going to change user account status for %{user}

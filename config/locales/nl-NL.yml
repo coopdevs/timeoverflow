@@ -317,6 +317,7 @@ nl-NL:
     more: Meer
     movements: Transacties
     next: Volgende
+    not_authorized: "Je hebt geen toestemming voor deze actie."
     or: of
     promote: Promotie tot beheerder
     reason: Reden
@@ -327,9 +328,11 @@ nl-NL:
     show: Tonen
     source_destination: Van/tot
     statistics: Statistieken
+    sure_delete_post: "Weet je zeker dat je dit bericht wilt verwijderen?"
     table:
       actions: Acties
     to: Naar
+    toggle_navigation: "Menu tonen of verbergen"
   inquiries:
     edit:
       submit: Verzoek wijzigen
@@ -362,6 +365,7 @@ nl-NL:
     pt-BR: Portuguese
     ja: Japanese
     nl-NL: Nederlands
+    pl: Pools
   mailers_globals:
     footer:
       text: "%{organization_name} van"
@@ -406,6 +410,13 @@ nl-NL:
   organization_notifier:
     member_deleted:
       body: Gebruiker %{username} heeft zich afgemeld bij de organisatie.
+      subject: Lidmaatschap verwijderd - %{organization_name}
+    new_petition:
+      subject: Nieuwe aanvraag - %{organization_name}
+    no_membership_warning:
+      subject: Vergeet niet lid te worden van een tijdbank
+    petition_sent:
+      subject: Aanvraag verzonden
     recent_posts:
       subject: Nieuwsbrief
       text1: 'Laatst gepubliceerde aanbiedingen:'
@@ -462,12 +473,14 @@ nl-NL:
       title: De software is ontworpen door en voor
       title2: Tijdbanken
   petitions:
+    accept: Accepteren
     application_sent: Aanvraag correct verzonden
     application_sent_body: Hallo! Uw sollicitatie bij %{organization_name} is correct
       verzonden.
     application_status: Aanvraag %{status}
     applications: Aanvragen
     apply: Aanmelden
+    decline: Weigeren
     new: Nieuwe aanvraag
     new_body: Hallo, %{username} heeft zojuist een verzoek ingediend om lid te worden
       van %{organization_name} Tijdbank. U kunt %{here_link} invoeren om het verzoek

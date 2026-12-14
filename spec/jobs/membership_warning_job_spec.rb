@@ -11,5 +11,13 @@ RSpec.describe MembershipWarningJob, type: :job do
         MembershipWarningJob.perform_now
       }.to change { ActionMailer::Base.deliveries.count }.by(1)
     end
+
+    it "does not remind a user who already applied to join a time bank" do
+      Petition.create!(user: user_with_no_memberships2, organization: org)
+
+      expect {
+        MembershipWarningJob.perform_now
+      }.not_to change { ActionMailer::Base.deliveries.count }
+    end
   end
 end

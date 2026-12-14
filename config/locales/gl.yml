@@ -316,6 +316,7 @@ gl:
     more: Máis
     movements: Transaccións
     next: Próximo
+    not_authorized: "Non tes permiso para realizar esta acción."
     or: 
     promote: Promover á persoa administradora
     reason: Razón
@@ -326,9 +327,11 @@ gl:
     show: Amosar
     source_destination: Dende/ata
     statistics: Estatísticas
+    sure_delete_post: "Seguro que queres eliminar esta publicación?"
     table:
       actions: Accións
     to: A
+    toggle_navigation: "Mostrar ou ocultar o menú"
   inquiries:
     edit:
       submit: Cambiar consulta
@@ -361,6 +364,7 @@ gl:
     pt-BR: Portugués (Brasil)
     ja: 
     nl-NL: Holandés
+    pl: Polaco
   mailers_globals:
     footer:
       text: "%{organization_name} de"
@@ -404,6 +408,13 @@ gl:
   organization_notifier:
     member_deleted:
       body: O usuario %{username} deu de baixa na organización.
+      subject: Membresía eliminada - %{organization_name}
+    new_petition:
+      subject: Nova solicitude - %{organization_name}
+    no_membership_warning:
+      subject: Non esquezas unirte a un banco de tempo
+    petition_sent:
+      subject: Solicitude enviada correctamente
     recent_posts:
       subject: Boletín informativo
       text1: 'Últimas ofertas publicadas:'
@@ -460,6 +471,7 @@ gl:
       title: O software deseñado por e para
       title2: Bancos de tempo
   petitions:
+    accept: Aceptar
     application_sent: 
     application_sent_body: 
     application_status: 

@@ -14,7 +14,7 @@ class Event < ApplicationRecord
   # Validates that only one resource id is set
   #
   def resource_presence
-    return if post_id.present? ^ member_id.present? ^ transfer_id.present?
+    return if [post_id, member_id, transfer_id].count(&:present?) == 1
 
     errors.add(:base, 'Specify only one resource id: `post_id`, `member_id` or `transfer_id`')
   end

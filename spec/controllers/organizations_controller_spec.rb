@@ -113,7 +113,7 @@ RSpec.describe OrganizationsController do
         post :update, params: { id: organization.id, organization: { name: 'New org name' } }
 
         expect(response).to redirect_to(root_path)
-        expect(flash[:error]).to eq('You are not authorized to perform this action.')
+        expect(flash[:error]).to eq(I18n.t('global.not_authorized'))
       end
     end
   end

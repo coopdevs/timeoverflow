@@ -100,7 +100,7 @@ class User < ApplicationRecord
   end
 
   def no_membership_warning?
-    confirmed? && terms_accepted_at.present? && !memberships?
+    confirmed? && terms_accepted_at.present? && !memberships? && !petitions.pending.exists?
   end
 
   def member(organization)

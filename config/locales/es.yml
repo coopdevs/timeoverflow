@@ -118,6 +118,15 @@ es:
       user:
         one: Usuario
         other: Usuarios
+      document:
+        one: Documento
+        other: Documentos
+      petition:
+        one: Solicitud
+        other: Solicitudes
+      member:
+        one: Miembro
+        other: Miembros
   application:
     landing:
       button: Entra
@@ -321,6 +330,7 @@ es:
     more: Ver más
     movements: Movimientos
     next: Siguiente
+    not_authorized: "No tienes permiso para realizar esta acción."
     or: o
     promote: Convertir en administrador
     reason: Razón
@@ -331,12 +341,15 @@ es:
     show: Mostrar
     source_destination: Origen/Destino
     statistics: Estadísticas
+    sure_delete_post: "¿Seguro que quieres eliminar esta publicación?"
     table:
       actions: Acciones
     to: a
+    toggle_navigation: "Mostrar u ocultar el menú"
   inquiries:
     edit:
       submit: Cambiar demanda
+      edit: Editar
     index:
       new_inquiry: Nueva demanda
     new:
@@ -366,6 +379,7 @@ es:
     pt-BR: Portugués
     ja: Japonés
     nl-NL: Holandès
+    pl: Polaco
   mailers_globals:
     footer:
       text: "%{organization_name} en"
@@ -396,6 +410,7 @@ es:
   offers:
     edit:
       submit: Cambiar oferta
+      edit: Editar
     index:
       by_category: Por categoría
       by_tag: Por etiqueta
@@ -410,6 +425,13 @@ es:
   organization_notifier:
     member_deleted:
       body: El usuario %{username} se ha dado de baja de la organización.
+      subject: Membresía eliminada - %{organization_name}
+    new_petition:
+      subject: Nueva solicitud - %{organization_name}
+    no_membership_warning:
+      subject: No olvides unirte a un banco de tiempo
+    petition_sent:
+      subject: Solicitud enviada correctamente
     recent_posts:
       subject: Boletín semanal
       text1: 'Últimas ofertas publicadas:'
@@ -419,6 +441,9 @@ es:
       give_time: Dar Tiempo a
     index:
       member_count: Número de usuarios
+      city: Ciudad
+      neighborhood: Barrio
+      web: Web
     new:
       new: Nuevo banco
     show:
@@ -464,6 +489,7 @@ es:
       title: El software diseñado por y para
       title2: los Bancos de Tiempo
   petitions:
+    accept: Aceptar
     application_sent: Solicitud enviada correctamente
     application_sent_body: Hola! Tu solicitud a %{organization_name}  se ha enviado
       correctamente. Alguien del equipo del banco de tiempo se pondrá en contacto
@@ -471,6 +497,7 @@ es:
     application_status: Solicitud %{status}
     applications: Solicitudes
     apply: Solicita unirte
+    decline: Rechazar
     new: Nueva solicitud
     new_body: Hola, %{username} acaba de solicitar unirse al Banco de Tiempo %{organization_name}.
       Puedes entrar %{here_link} para aceptar o rechazar la solicitud. Una vez que
@@ -571,7 +598,10 @@ es:
         other: "%{count} minutos"
     new:
       error_amount: "El tiempo debe ser de al menos 1 minuto, en minutos enteros"
+      give_time: Dar tiempo a
   users:
+    manage:
+      actions: Acciones
     avatar:
       change_your_image: Cambia tu imagen
       crop_the_image: Recortar la imagen
@@ -626,6 +656,7 @@ es:
       quantity: Cantidad
       reason: Razón
       user_no: 'Nº Usuario:'
+      superadmin: Administrador del sistema
     user_rows:
       activate: Activar
       active_warning: Va a cambiar el estado de la cuenta del usuario %{user}

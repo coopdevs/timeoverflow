@@ -171,6 +171,18 @@ RSpec.describe UsersController do
       expect(assigns(:members).last).to eq(member)
     end
 
+    context 'with views' do
+      render_views
+
+      it 'shows no phone link for members without a phone' do
+        user.update_column(:phone, nil)
+
+        get :manage
+
+        expect(response.body).not_to include('href="tel:"')
+      end
+    end
+
     context 'when sorting by balance' do
       before do
         member_admin.account.update_attribute(:balance, 3600)

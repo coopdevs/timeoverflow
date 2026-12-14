@@ -30,7 +30,7 @@ class TransferSourcesOptions
     accountable = account.accountable
 
     [
-      "#{accountable.display_id} #{accountable.class} #{accountable}",
+      "#{accountable.display_id} #{accountable.class.model_name.human} #{accountable}",
       account.id
     ]
   end

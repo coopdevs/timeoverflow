@@ -17,7 +17,7 @@
     <%= f.select :category_id, categories_for_select, { include_blank: true }, class: "form-control" %>
   </div>
   <div class="mb-3">
-    <%= label :post, :is_group, I18n.t("shared.post_form.group_#{post.class.name.downcase}"), required: true %>
+    <%= f.label :is_group, I18n.t("shared.post_form.group_#{post.class.name.downcase}") %>
     <%= f.check_box :is_group, class: 'inline-checkbox' %>
   </div>
   <div class="mb-3">

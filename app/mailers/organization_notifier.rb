@@ -19,7 +19,7 @@ class OrganizationNotifier < ActionMailer::Base
 
     I18n.with_locale(org_managers.first&.locale) do
       mail(
-        subject: "New Application - #{organization.name}",
+        subject: default_i18n_subject(organization_name: organization.name),
         bcc: org_managers.pluck(:email).uniq
       )
     end
@@ -30,7 +30,7 @@ class OrganizationNotifier < ActionMailer::Base
 
     I18n.with_locale(petition.user.locale) do
       mail(
-        subject: 'Application sent correctly',
+        subject: default_i18n_subject(organization_name: @organization_name),
         to: petition.user.email
       )
     end
@@ -42,7 +42,7 @@ class OrganizationNotifier < ActionMailer::Base
 
     I18n.with_locale(org_managers.first&.locale) do
       mail(
-        subject: "Membership deleted - #{organization.name}",
+        subject: default_i18n_subject(organization_name: organization.name),
         bcc: org_managers.pluck(:email).uniq
       )
     end
@@ -51,7 +51,7 @@ class OrganizationNotifier < ActionMailer::Base
   def no_membership_warning(user)
     I18n.with_locale(user.locale) do
       mail(
-        subject: "Do not forget to join a Timebank",
+        subject: default_i18n_subject,
         to: user.email
       )
     end

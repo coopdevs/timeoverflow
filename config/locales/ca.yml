@@ -319,6 +319,7 @@ ca:
     more: Veure més
     movements: Moviments
     next: Següent
+    not_authorized: "No tens permís per fer aquesta acció."
     or: o
     promote: Convertir en administrador
     reason: Raó
@@ -329,9 +330,11 @@ ca:
     show: Mostrar
     source_destination: Origen/Destí
     statistics: Estadístiques
+    sure_delete_post: "Segur que vols eliminar aquesta publicació?"
     table:
       actions: Accions
     to: a
+    toggle_navigation: "Mostra o amaga el menú"
   inquiries:
     edit:
       submit: Canviar demanda
@@ -364,6 +367,7 @@ ca:
     pt-BR: Portuguès
     ja: 
     nl-NL: Holandès
+    pl: Polonès
   mailers_globals:
     footer:
       text: "%{organization_name} en"
@@ -407,6 +411,13 @@ ca:
   organization_notifier:
     member_deleted:
       body: L'usuari %{username} s'ha donat de baixa de l'organització.
+      subject: Membre donat de baixa - %{organization_name}
+    new_petition:
+      subject: Nova sol·licitud - %{organization_name}
+    no_membership_warning:
+      subject: No oblidis unir-te a un banc de temps
+    petition_sent:
+      subject: Sol·licitud enviada correctament
     recent_posts:
       subject: Butlletí setmanal
       text1: 'Últimas ofertas publicadas:'
@@ -462,6 +473,7 @@ ca:
       title: El software disenyat per i per
       title2: als Bancs de Temps
   petitions:
+    accept: Acceptar
     application_sent: Sol·licitud enviada correctament
     application_sent_body: Hola! La teva sol·licitud a %{organization_name} s'ha enviat
       correctament. Algú de l'equip del banc de temps es posarà en contacte amb tu
@@ -469,6 +481,7 @@ ca:
     application_status: Sol·licitud %{status}
     applications: Sol·licituds
     apply: Sol·licita unir-te
+    decline: Rebutjar
     new: Nova sol·licitud
     new_body: Hola, %{username} acaba de sol·licitar unir-se al Banc de Temps %{organization_name}.
       Pots accedir %{here_link} per acceptar o rebutjar la sol·licitud. Un cop acceptis

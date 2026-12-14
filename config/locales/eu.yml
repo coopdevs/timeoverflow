@@ -316,6 +316,7 @@ eu:
     more: 'Gehiago ikusi  '
     movements: Mugimenduak
     next: Hurrengoa
+    not_authorized: "Ez duzu ekintza hau egiteko baimenik."
     or: 
     promote: Administratzaile bihurtu
     reason: Arrazoia
@@ -326,9 +327,11 @@ eu:
     show: Erakutsi
     source_destination: Jatorria/ helmuga
     statistics: Estatistika
+    sure_delete_post: "Ziur argitalpen hau ezabatu nahi duzula?"
     table:
       actions: Ekintzak
     to: ra
+    toggle_navigation: "Erakutsi edo ezkutatu menua"
   inquiries:
     edit:
       submit: Eskaera aldatu
@@ -361,6 +364,7 @@ eu:
     pt-BR: Portugesa
     ja: 
     nl-NL: Holandera
+    pl: Poloniera
   mailers_globals:
     footer:
       text: "%{organization_name}tik"
@@ -405,6 +409,13 @@ eu:
   organization_notifier:
     member_deleted:
       body: Erabiltzaileak %{username} erakundetik baja eman du.
+      subject: Kidetza ezabatua - %{organization_name}
+    new_petition:
+      subject: Eskaera berria - %{organization_name}
+    no_membership_warning:
+      subject: Ez ahaztu denbora-banku batean sartzea
+    petition_sent:
+      subject: Eskaera behar bezala bidali da
     recent_posts:
       subject: Asteroko buletina
       text1: Argitaraturiko azken eskaintzak
@@ -459,6 +470,7 @@ eu:
       title: Denbora  bankuek  diseinaturiko softwarea,
       title2: Denbora bankuentzat
   petitions:
+    accept: Onartzen dut
     application_sent: 
     application_sent_body: 
     application_status: 
