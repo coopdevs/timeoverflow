@@ -12,7 +12,7 @@
               <span class="input-group-prepend">
                 <%= glyph(:lock) %>
               </span>
-              <%= f.password_field :password, required: true, autofocus: true, placeholder: t(".new_password"), class: "form-control form-control-lg" %>
+              <%= f.password_field :password, required: true, autofocus: true, autocomplete: "new-password", placeholder: t(".new_password"), "aria-label": t(".new_password"), class: "form-control form-control-lg" %>
             </div>
           </div>
           <div class="mb-3">
@@ -20,7 +20,7 @@
               <span class="input-group-prepend">
                 <%= glyph(:lock) %>
               </span>
-              <%= f.password_field :password_confirmation, required: true, placeholder: t(".confirm_password"), oninput: "this.setCustomValidity(this.value != form.user_password.value ? '#{t(".passwords_not_match")}' : '')", class: "form-control form-control-lg" %>
+              <%= f.password_field :password_confirmation, required: true, autocomplete: "new-password", placeholder: t(".confirm_password"), "aria-label": t(".confirm_password"), oninput: "this.setCustomValidity(this.value != form.user_password.value ? '#{t(".passwords_not_match")}' : '')", class: "form-control form-control-lg" %>
             </div>
           </div>
           <div class="form-control">
