@@ -103,7 +103,7 @@ class UsersController < ApplicationController
     orders = result.order_values.map { |order| order.direction == :asc ? "#{order.to_sql} NULLS FIRST" : "#{order.to_sql} NULLS LAST" }
     result = result.except(:order).order(orders.join(", ")) if orders.count > 0
 
-    @members = result.eager_load(:account, :user).page(params[:page]).per(20)
+    @members = result.eager_load(:account, :user).preload(user: { avatar_attachment: :blob }).page(params[:page]).per(20)
 
     @member_view_models =
       @members.map { |m| MemberDecorator.new(m, self.class.helpers) }
