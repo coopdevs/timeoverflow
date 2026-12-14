@@ -123,8 +123,9 @@ RSpec.configure do |config|
     DatabaseCleaner.clean
   end
 
-  # Reset locale before each feature spec
-  config.before(:each, type: :feature) do
+  # Reset locale before each spec: a spec that changes I18n.locale must not
+  # change the language of the specs that happen to run after it
+  config.before(:each) do
     I18n.locale = I18n.default_locale
   end
 
