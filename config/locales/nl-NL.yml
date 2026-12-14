@@ -336,6 +336,7 @@ nl-NL:
   inquiries:
     edit:
       submit: Verzoek wijzigen
+      edit: "Bewerken"
     index:
       new_inquiry: Nieuw verzoek
     new:
@@ -396,6 +397,7 @@ nl-NL:
   offers:
     edit:
       submit: Aanbod wijzigen
+      edit: "Bewerken"
     index:
       by_category: Per categorie
       by_tag: Per label
@@ -426,6 +428,9 @@ nl-NL:
       give_time: Tijd geven aan
     index:
       member_count: Aantal gebruikers
+      city: "Plaats"
+      neighborhood: "Wijk"
+      web: "Website"
     new:
       new: Nieuwe bank
     show:
@@ -582,6 +587,7 @@ nl-NL:
         other: "%{count} minuten"
     new:
       error_amount: Tijd moet groter zijn dan 0
+      give_time: "Tijd geven aan"
   users:
     avatar:
       change_your_image: Uw afbeelding wijzigen
@@ -637,6 +643,7 @@ nl-NL:
       quantity: Aantal
       reason: Reden
       user_no: 'Gebruiker #:'
+      superadmin: "Systeembeheerder"
     user_rows:
       activate: Activeren
       active_warning: U gaat de accountstatus van gebruiker %{user} wijzigen
@@ -646,6 +653,8 @@ nl-NL:
       manage_warning: U gaat de rechten van gebruiker %{user} wijzigen
       sure_delete: Weet u zeker dat u uw lidmaatschap van %{organization_name} wilt
         verwijderen?
+    manage:
+      actions: "Acties"
   views:
     pagination:
       first: Eerst

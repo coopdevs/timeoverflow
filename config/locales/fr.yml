@@ -336,6 +336,7 @@ fr:
   inquiries:
     edit:
       submit: Modifier la demande
+      edit: "Modifier"
     index:
       new_inquiry: Nouvelle demande
     new:
@@ -395,6 +396,7 @@ fr:
   offers:
     edit:
       submit: Modifier l'offre
+      edit: "Modifier"
     index:
       by_category: Par catégorie
       by_tag: Par tag
@@ -425,6 +427,9 @@ fr:
       give_time: Donner du temps à
     index:
       member_count: Nombre d'utilisateurs·rices
+      city: "Ville"
+      neighborhood: "Quartier"
+      web: "Site web"
     new:
       new: Nouvelle Banque
     show:
@@ -580,6 +585,7 @@ fr:
         other: "%{count} minutes"
     new:
       error_amount: Le temps doit être supérieur à 0
+      give_time: "Donner du temps à"
   users:
     avatar:
       change_your_image: Changer l'image
@@ -635,6 +641,7 @@ fr:
       quantity: Quantité
       reason: Raison
       user_no: 'Utilisateur·rice # :'
+      superadmin: "Administrateur système"
     user_rows:
       activate: Activer
       active_warning: Vous êtes sur le point de changer le statut du compte de %{user}
@@ -644,6 +651,8 @@ fr:
       manage_warning: Vous êtes sur le point modifier les privilèges de %{user}
       sure_delete: Êtes-vous de vouloir supprimer votre inscription à %{organization_name}
         ?
+    manage:
+      actions: "Actions"
   views:
     pagination:
       first: "&laquo; Première"
