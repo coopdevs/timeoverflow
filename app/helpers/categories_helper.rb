@@ -4,7 +4,7 @@ module CategoriesHelper
   end
 
   def categories_for_select
-    all_categories.map { |cat| [cat.name, cat.id] }
+    all_categories.map { |cat| [cat.display_name, cat.id] }
   end
 
   def category_icon(category)
