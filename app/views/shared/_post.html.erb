@@ -44,6 +44,7 @@
           <h3>
             <%= t "global.contact_details" %>
           </h3>
+          <dl class="mb-0">
           <% if post.user.has_valid_email? %>
             <dt><%= User.human_attribute_name :email %></dt>
             <dd><%= mail_to post.user.email %></dd>
@@ -57,6 +58,7 @@
               <% end %>
             </dd>
           <% end %>
+          </dl>
         </div>
       </div>
     <% end %>

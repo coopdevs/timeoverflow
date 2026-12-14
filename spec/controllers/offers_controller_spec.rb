@@ -167,6 +167,20 @@ RSpec.describe OffersController, type: :controller do
               get :show, params: { id: offer.id }
               expect(assigns(:destination_account)).to eq(member.account)
             end
+
+            context 'with views' do
+              render_views
+
+              it 'keeps the contact details of the offer in a description list' do
+                member.user.update_columns(phone: "600100200")
+
+                get :show, params: { id: offer.id }
+
+                page = Nokogiri::HTML(response.body)
+                expect(page.css("dt").size).to eq(2)
+                expect(page.css("dt").map { |dt| dt.parent.name }.uniq).to eq(["dl"])
+              end
+            end
           end
         end
       end
@@ -199,6 +213,24 @@ RSpec.describe OffersController, type: :controller do
       it 'assigns the requested offer to @offer' do
         get :show, params: { id: offer.id }
         expect(assigns(:offer)).to eq(offer)
+      end
+    end
+  end
+
+  describe "GET #new" do
+    before { login(member.user) }
+
+    context "with views" do
+      render_views
+
+      it "links the category and tag labels to their selects" do
+        get :new
+
+        page = Nokogiri::HTML(response.body)
+        %w[offer[category_id] offer[tag_list][]].each do |name|
+          select = page.at_css("select[name='#{name}']")
+          expect(page.at_css("label[for='#{select['id']}']")).to be_present, name
+        end
       end
     end
   end
