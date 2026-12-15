@@ -107,6 +107,23 @@ RSpec.describe UsersController do
         expect(assigns(:members).map(&:user))
           .to eq([user, another_user, admin_user, wrong_user, empty_email_user])
       end
+
+      context 'with views' do
+        render_views
+
+        it 'does not announce the dropdowns of links as application menus' do
+          login(admin_user)
+
+          get :index
+
+          page = Nokogiri::HTML(response.body)
+          [manage_users_path, user_list_report_path, global_activity_statistics_path].each do |path|
+            expect(page.at_css(".dropdown-menu a[href='#{path}']")).to be_present
+          end
+          expect(page.css('[role=menu]')).to be_empty
+          expect(page.css('.dropdown-menu > li[role]')).to be_empty
+        end
+      end
     end
 
     context 'with a member deactivate' do

@@ -27,6 +27,18 @@ RSpec.describe OffersController, type: :controller do
         expect(assigns(:offers)).to eq([other_offer, offer])
       end
 
+      context "with views" do
+        render_views
+
+        it "does not announce the category filter as an application menu" do
+          get :index
+
+          page = Nokogiri::HTML(response.body)
+          expect(page.at_css(".dropdown-menu a[href*='cat=#{test_category.id}']")).to be_present
+          expect(page.css("[role=menu]")).to be_empty
+        end
+      end
+
       context "when one offer is not active" do
         before do
           other_offer.active = false

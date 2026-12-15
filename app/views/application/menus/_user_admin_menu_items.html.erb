@@ -10,7 +10,7 @@
       <% end %>
     </li>
   <% end %>
-  <li class="dropdown-divider" role="presentation"></li>
+  <li><hr class="dropdown-divider"></li>
 <% end %>
 
 <li>
@@ -45,7 +45,7 @@
   </li>
 <% end %>
 
-<li class="dropdown-divider" role="presentation"></li>
+<li><hr class="dropdown-divider"></li>
 <li>
   <%= link_to destroy_user_session_path, method: :delete, class: "dropdown-item" do %>
     <%= glyph :log_out %>
