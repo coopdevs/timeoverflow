@@ -3,6 +3,7 @@ require 'sidekiq/cron/web'
 
 Rails.application.routes.draw do
   root to: "home#index"
+  get "/manifest.webmanifest", to: "manifests#show", as: :web_app_manifest
 
   authenticate :user, lambda { |u| Rails.env.development? || u.superadmin? } do
     mount Sidekiq::Web => '/sidekiq'
