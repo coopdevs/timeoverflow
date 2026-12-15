@@ -542,10 +542,12 @@ gl:
       unknown: Descoñecido
     global_activity:
       bank_activity: Actividade do Peto
+      end_date: Data de fin
       global_activity: Actividade global
       num_swaps: Transaccións
       per_month: Por mes
       show: Amosar
+      start_date: Data de inicio
       total_hours: Horas transferidas
       users_reg: Persoas usuarias rexistradas
     inactive_users:

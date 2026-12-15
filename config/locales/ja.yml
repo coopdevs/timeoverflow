@@ -500,10 +500,12 @@ ja:
       unknown: 不明
     global_activity:
       bank_activity: タイムバンクの活動
+      end_date: 終了日
       global_activity: 世界的活動
       num_swaps: " 取引履歴"
       per_month: 月別
       show: 表示
+      start_date: 開始日
       total_hours: " 転送された時間"
       users_reg: " 登録ユーザー"
     inactive_users:

@@ -548,10 +548,12 @@ ca:
       unknown: Desconegut
     global_activity:
       bank_activity: Activitat del banc
+      end_date: Data de fi
       global_activity: Activitat global
       num_swaps: " Intercanvis"
       per_month: Per mesos
       show: Mostrar
+      start_date: Data d'inici
       total_hours: " Hores intercanviades"
       users_reg: " Altes usuaris"
     inactive_users:

@@ -548,10 +548,12 @@ nl-NL:
       unknown: Onbekend
     global_activity:
       bank_activity: Bankactiviteit
+      end_date: Einddatum
       global_activity: Wereldwijde activiteit
       num_swaps: " Transacties"
       per_month: Per maand
       show: Weergeven
+      start_date: Begindatum
       total_hours: " antal overgeboekte uren"
       users_reg: " Geregistreerde gebruikers"
     inactive_users:

@@ -559,10 +559,12 @@ es:
       unknown: Desconocido
     global_activity:
       bank_activity: Actividad del banco
+      end_date: Fecha de fin
       global_activity: Actividad global
       num_swaps: " Intercambios"
       per_month: Por meses
       show: Mostrar
+      start_date: Fecha de inicio
       total_hours: " Horas intercambiadas"
       users_reg: " Altas de usuario"
     inactive_users:
