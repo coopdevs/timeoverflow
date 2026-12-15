@@ -21,7 +21,7 @@
         <a class="dropdown-toggle nav-link text-primary" href="#" data-bs-toggle="dropdown" role="button" aria-expanded="false">
           <%= @category ? @category.display_name : Category.model_name.human %>
         </a>
-        <ul class="dropdown-menu" role="menu">
+        <ul class="dropdown-menu">
           <li>
             <%= link_to "× #{t('global.all')}", base_path, class: "dropdown-item" %>
           </li>

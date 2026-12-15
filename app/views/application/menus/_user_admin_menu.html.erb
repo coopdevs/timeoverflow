@@ -3,7 +3,7 @@
     <%= image_tag avatar_url(current_user), style: "margin: -8px auto" %>
     <%= current_user.email %>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <%= render 'application/menus/user_admin_menu_items' %>
   </ul>
 </li>

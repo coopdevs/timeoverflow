@@ -3,7 +3,7 @@
     <%= glyph :paperclip %>
     <%= t "application.navbar.reports" %>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <%= link_to user_list_report_path, data: { popup: true }, class: "dropdown-item" do %>
         <%= glyph :list_alt %>
@@ -28,7 +28,7 @@
         <%= Transfer.model_name.human(count: :many) %>
       <% end %>
     </li>
-    <li class="dropdown-divider" role="presentation"></li>
+    <li><hr class="dropdown-divider"></li>
     <li>
       <%= link_to download_all_report_path, class: "dropdown-item" do %>
         <%= glyph :download %>
