@@ -11,13 +11,13 @@
     <link href="/favicon.ico" rel="shortcut icon">
   </head>
   <body>
-    <div class="container">
+    <main class="container">
       <div class="my-3">
         <%= t 'reports.download' %>
         <%= link_to 'CSV', url_for(params.to_unsafe_h.merge(format: :csv)) %>
         <%= link_to 'PDF', url_for(params.to_unsafe_h.merge(format: :pdf)) %>
       </div>
       <%= yield %>
-    </div>
+    </main>
   </body>
 </html>

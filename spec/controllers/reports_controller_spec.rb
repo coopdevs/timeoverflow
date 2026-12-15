@@ -70,6 +70,19 @@ RSpec.describe ReportsController do
         expect(response.body).to eq(report.run)
         expect(response.media_type).to eq("application/pdf")
       end
+
+      context 'with views' do
+        render_views
+
+        it 'puts the report and its download links into one main landmark' do
+          get :post_list, params: { type: 'offer' }
+
+          page = Nokogiri::HTML(response.body)
+          expect(page.css('main').size).to eq(1)
+          expect(page.css('main a').map(&:text)).to include('CSV', 'PDF')
+          expect(page.at_css('main table').text).to include(active_organization_offers.first.title)
+        end
+      end
     end
 
     describe 'GET #transfer_list' do

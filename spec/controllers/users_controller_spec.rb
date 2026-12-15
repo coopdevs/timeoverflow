@@ -60,6 +60,19 @@ RSpec.describe UsersController do
       expect(assigns(:members).first).to eq(member)
     end
 
+    context 'with views' do
+      render_views
+
+      it 'puts the page content into one main landmark' do
+        get :index
+
+        page = Nokogiri::HTML(response.body)
+        expect(page.css('main').size).to eq(1)
+        expect(page.at_css('main.container.content .container-fluid')).to be_present
+        expect(page.at_css('main nav')).to be_nil
+      end
+    end
+
     context 'when a user has many memberships' do
       let!(:member_in_another_organization) { Fabricate(:member, user: user) }
 
