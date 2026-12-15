@@ -542,10 +542,12 @@ pt-BR:
       unknown: Desconhecido
     global_activity:
       bank_activity: Atividade do banco
+      end_date: Data de término
       global_activity: Atividade global
       num_swaps: Trocas
       per_month: Por meses
       show: Mostrar
+      start_date: Data de início
       total_hours: Horas trocadas
       users_reg: Registro de usuário
     inactive_users:

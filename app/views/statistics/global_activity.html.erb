@@ -29,10 +29,12 @@
       <input class="form-control"
              type="date"
              name="from"
+             aria-label="<%= t '.start_date' %>"
              value="<%= params[:from] %>">
       <input class="form-control"
              type="date"
              name="to"
+             aria-label="<%= t '.end_date' %>"
              value="<%= params[:to] %>">
       <button class="btn btn-secondary" type="submit">
         <%= t '.show' %>

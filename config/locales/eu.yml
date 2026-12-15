@@ -541,10 +541,12 @@ eu:
       unknown: Ezezaguna
     global_activity:
       bank_activity: Bankuaren eginkizunak
+      end_date: Amaiera-data
       global_activity: Ekintza orokorra
       num_swaps: Trukeak
       per_month: Hilabeteka
       show: Erakutsi
+      start_date: Hasiera-data
       total_hours: Trukaturiko orduak
       users_reg: Erabiltzaileen altak
     inactive_users:

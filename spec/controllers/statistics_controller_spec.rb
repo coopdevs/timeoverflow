@@ -25,6 +25,20 @@ RSpec.describe StatisticsController do
       expect(assigns(:num_swaps)).to eq(2)
       expect(assigns(:total_hours)).to eq(1200)
     end
+
+    context 'with views' do
+      render_views
+
+      it 'gives the date fields a name' do
+        get :global_activity
+
+        page = Nokogiri::HTML(response.body)
+        expect(page.at_css('input[type=date][name=from]')['aria-label'])
+          .to eq(I18n.t('statistics.global_activity.start_date'))
+        expect(page.at_css('input[type=date][name=to]')['aria-label'])
+          .to eq(I18n.t('statistics.global_activity.end_date'))
+      end
+    end
   end
 
   describe 'GET #type_swaps' do

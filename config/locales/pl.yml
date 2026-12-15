@@ -589,10 +589,12 @@ pl:
       unknown: Nie podano
     global_activity:
       bank_activity: Aktywność banku czasu
+      end_date: Data końcowa
       global_activity: Aktywność ogólna
       num_swaps: " Wymiany"
       per_month: Według miesięcy
       show: Pokaż
+      start_date: Data początkowa
       total_hours: " Przelane godziny"
       users_reg: " Zarejestrowani użytkownicy"
     inactive_users:

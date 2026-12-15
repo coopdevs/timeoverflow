@@ -554,10 +554,12 @@ en:
       unknown: Unknown
     global_activity:
       bank_activity: Bank Activity
+      end_date: End date
       global_activity: Global Activity
       num_swaps: " Transactions"
       per_month: By Month
       show: Show
+      start_date: Start date
       total_hours: " Hours transfered"
       users_reg: " Registered users"
     inactive_users:

@@ -546,10 +546,12 @@ fr:
       unknown: Non connu
     global_activity:
       bank_activity: Activité de la Banque
+      end_date: Date de fin
       global_activity: Activité globale
       num_swaps: Transferts
       per_month: Par mois
       show: Voir
+      start_date: Date de début
       total_hours: Heures transférées
       users_reg: Inscriptions
     inactive_users:
