@@ -1,6 +1,6 @@
 <div class="col-sm-3 col-5 text-center">
   <% if @user == current_user %>
-    <%= image_tag avatar_url(@user, 140) %>
+    <%= image_tag avatar_url(@user, 140), alt: "" %>
     <%= form_with url: update_avatar_path, id: "form_photo", method: :put do |f| %>
       <%= label_tag "avatar-js", "avatar", class: "form-label" do %>
         <a class="btn btn-link">
@@ -21,7 +21,7 @@
             <div class="modal-body">
               <div id="container_crop" class="col-12">
                 <div id="crop_panel"></div>
-                <img id="original_img">
+                <img id="original_img" alt="">
               </div>
             </div>
             <div class="modal-footer">
@@ -44,6 +44,6 @@
       </div>
     <% end %>
   <% else %>
-    <%= image_tag avatar_url(@user, 140) %>
+    <%= image_tag avatar_url(@user, 140), alt: "" %>
   <% end %>
 </div>

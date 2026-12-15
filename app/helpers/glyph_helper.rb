@@ -12,7 +12,8 @@ module GlyphHelper
     kind = kind.to_s.underscore
     content_tag :span, "",
                 class: "glyphicon glyphicon-#{glyph_name(kind)}",
-                title: title
+                title: title,
+                "aria-hidden": true
   end
 
   private

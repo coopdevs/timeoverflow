@@ -40,7 +40,7 @@
           </div>
         </div>
         <div class="card-body">
-          <%= link_to image_tag(avatar_url(post.user, 100)), post.user %>
+          <%= link_to image_tag(avatar_url(post.user, 100), alt: post.member.display_name_with_uid), post.user %>
           <h3>
             <%= t "global.contact_details" %>
           </h3>

@@ -49,6 +49,7 @@
                 <%= link_to glyph(:trash),
                             delete_reason_transfer_path(mv.transfer),
                             method: :put,
+                            aria: { label: t("global.delete") },
                             data: { confirm: t(".delete_reason") } %>
               <% end %>
             </td>

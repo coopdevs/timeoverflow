@@ -20,7 +20,7 @@
         <% if admin? %>
           <li class="nav-item">
             <a href="<%= new_user_path %>" class="nav-link text-primary">
-              <span class="glyphicon glyphicon-plus"></span>
+              <span class="glyphicon glyphicon-plus" aria-hidden="true"></span>
               <%= t "helpers.submit.create", model: User.model_name.human %>
             </a>
           </li>
@@ -55,7 +55,7 @@
               </th>
               <% if current_user.manages? current_organization %>
                 <th>
-                  <span class="glyphicon glyphicon-hand-down"></span>
+                  <span class="glyphicon glyphicon-hand-down" aria-hidden="true"></span>
                   <%= t(".actions") %>
                 </th>
               <% end %>
