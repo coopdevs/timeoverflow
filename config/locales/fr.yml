@@ -86,6 +86,9 @@ fr:
           attributes:
             base:
               same_account: Un tranfert ne peut pas être fait vers le même compte.
+            amount:
+              greater_than_or_equal_to: "doit être d'au moins 1 minute"
+              not_an_integer: "doit être un nombre entier de minutes"
         user:
           attributes:
             email:
@@ -97,15 +100,24 @@ fr:
       comment:
         one: Commentaire
         other: Commentaires
+      document:
+        one: Document
+        other: Documents
       inquiry:
         one: Demande
         other: Demandes
+      member:
+        one: Membre
+        other: Membres
       offer:
         one: Offre
         other: Offres
       organization:
         one: Banque de temps
         other: Banques de temps
+      petition:
+        one: Demande d'inscription
+        other: Demandes d'inscription
       post:
         one: Annonce
         other: Annonces
@@ -366,7 +378,7 @@ fr:
     fr: Français
     gl: Galicien
     pt-BR: Portugais
-    ja: 
+    ja: Japonais
     nl-NL: Néerlandais
     pl: Polonais
   mailers_globals:
