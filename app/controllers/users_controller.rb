@@ -102,6 +102,8 @@ class UsersController < ApplicationController
     result = @search.result
     orders = result.order_values.map { |order| order.direction == :asc ? "#{order.to_sql} NULLS FIRST" : "#{order.to_sql} NULLS LAST" }
     result = result.except(:order).order(orders.join(", ")) if orders.count > 0
+    # Keep page boundaries stable when multiple members share the same sort value.
+    result = result.order(id: :asc)
 
     @members = result.eager_load(:account, :user).preload(user: { avatar_attachment: :blob }).page(params[:page]).per(20)
 
