@@ -52,6 +52,22 @@ RSpec.describe UsersController do
       expect(assigns(:members).last).to eq(another_member)
     end
 
+    it "keeps tied and missing sign-in times in a stable order across pages" do
+      40.times { Fabricate(:member, organization: test_organization) }
+      members = test_organization.members.active.order(:id).to_a
+      signed_in = members.last(30)
+      never_signed_in = members - signed_in
+      User.where(id: never_signed_in.map(&:user_id)).update_all(last_sign_in_at: nil)
+      User.where(id: signed_in.map(&:user_id)).update_all(last_sign_in_at: Time.current)
+
+      ids = (1..3).flat_map do |page|
+        get :index, params: { page: page }
+        assigns(:members).map(&:id)
+      end
+
+      expect(ids).to eq((signed_in + never_signed_in).map(&:id))
+    end
+
     it 'allows to sort by member_uid' do
       member.increment!(:member_uid, Member.maximum(:member_uid) + 1)
 
@@ -186,6 +202,14 @@ RSpec.describe UsersController do
     context 'when sorting by balance' do
       before do
         member_admin.account.update_attribute(:balance, 3600)
+      end
+
+      it "orders members with equal balances by member id" do
+        another_member.account.update!(balance: 3600)
+
+        get :manage, params: { q: { s: "account_balance desc" } }
+
+        expect(assigns(:members).first(2)).to eq([another_member, member_admin])
       end
 
       context 'desc' do
