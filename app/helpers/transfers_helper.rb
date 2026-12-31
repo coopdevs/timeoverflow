@@ -14,9 +14,10 @@ module TransfersHelper
       if account.accountable.blank?
         I18n.t('users.show.deleted_user')
       elsif account.accountable_type == 'Organization'
-        link_to_if(with_links, account, organization_path(account.accountable))
+        with_links ? link_to(account, organization_path(account.accountable)) : account.to_s
       elsif account.accountable.active
-        link_to_if(with_links, account.accountable.display_name_with_uid, user_path(account.accountable.user))
+        name = account.accountable.display_name_with_uid
+        with_links ? link_to(name, user_path(account.accountable.user)) : name
       else
         I18n.t('users.show.inactive_user')
       end
